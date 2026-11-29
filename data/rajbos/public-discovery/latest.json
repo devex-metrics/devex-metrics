@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T15:21:45.000Z",
+  "generated_at": "2026-11-29T15:23:29.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,20 +941,20 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "e142029c2d2e277548130ae87b956c57479c987e",
-      "files": 1502,
-      "bytes": 28629378,
-      "source_loc": 295742,
+      "head_sha": "4c8f53c0565d95cc10d1116cc7dd06b615fea80f",
+      "files": 1512,
+      "bytes": 28718068,
+      "source_loc": 296954,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 744,
-          "loc": 242666
+          "files": 748,
+          "loc": 243228
         },
         {
           "name": "JavaScript",
-          "files": 94,
-          "loc": 28435
+          "files": 97,
+          "loc": 29085
         },
         {
           "name": "CSS",
@@ -972,10 +972,9 @@
           "loc": 3874
         }
       ],
-      "commits_30d": 257,
-      "commits_90d": 1047,
+      "commits_30d": 268,
+      "commits_90d": 1018,
       "commits_90d_trend": [
-        40,
         26,
         22,
         23,
@@ -1063,8 +1062,9 @@
         8,
         72,
         27,
+        2,
         0,
-        0
+        9
       ],
       "contributor_count": 29,
       "adr_count": 15,
@@ -1072,8 +1072,8 @@
       "produces_count": 33,
       "consumes_count": 299,
       "activity": {
-        "commits_30d": 257,
-        "commits_90d": 1047,
+        "commits_30d": 268,
+        "commits_90d": 1030,
         "complete": true
       },
       "team_activity": {
@@ -1252,7 +1252,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         1,
@@ -1279,6 +1278,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1683,7 +1683,6 @@
         0,
         0,
         0,
-        0,
         3,
         0,
         0,
@@ -1745,6 +1744,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -1850,7 +1850,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1902,6 +1901,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -2004,7 +2004,6 @@
         0,
         0,
         0,
-        0,
         9,
         0,
         0,
@@ -2041,6 +2040,7 @@
         0,
         3,
         3,
+        0,
         0,
         0,
         0,
@@ -2113,7 +2113,6 @@
       "commits_30d": 19,
       "commits_90d": 31,
       "commits_90d_trend": [
-        0,
         4,
         0,
         0,
@@ -2202,6 +2201,7 @@
         8,
         1,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2245,7 +2245,6 @@
       "commits_30d": 13,
       "commits_90d": 17,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2334,6 +2333,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 5,
@@ -2397,9 +2397,8 @@
         }
       ],
       "commits_30d": 72,
-      "commits_90d": 391,
+      "commits_90d": 363,
       "commits_90d_trend": [
-        28,
         2,
         9,
         1,
@@ -2488,6 +2487,7 @@
         1,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -2497,7 +2497,7 @@
       "consumes_count": 56,
       "activity": {
         "commits_30d": 72,
-        "commits_90d": 391,
+        "commits_90d": 363,
         "complete": true
       },
       "team_activity": {
@@ -2565,8 +2565,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2745,9 +2745,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2841,8 +2841,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2943,9 +2943,8 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 3,
+      "commits_90d": 2,
       "commits_90d_trend": [
-        1,
         0,
         0,
         0,
@@ -3034,6 +3033,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -3043,7 +3043,7 @@
       "consumes_count": 26,
       "activity": {
         "commits_30d": 0,
-        "commits_90d": 3,
+        "commits_90d": 2,
         "complete": true
       },
       "team_activity": {
@@ -3065,9 +3065,9 @@
     },
     {
       "full_name": "rajbos/rajbos.github.io",
-      "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894",
+      "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f",
       "files": 753,
-      "bytes": 183351848,
+      "bytes": 183355348,
       "source_loc": 1667,
       "languages": [
         {
@@ -3096,10 +3096,9 @@
           "loc": 1
         }
       ],
-      "commits_30d": 0,
-      "commits_90d": 21,
+      "commits_30d": 7,
+      "commits_90d": 28,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -3188,7 +3187,8 @@
         0,
         0,
         0,
-        0
+        0,
+        7
       ],
       "contributor_count": 11,
       "adr_count": 0,
@@ -3196,8 +3196,8 @@
       "produces_count": 0,
       "consumes_count": 1,
       "activity": {
-        "commits_30d": 0,
-        "commits_90d": 21,
+        "commits_30d": 7,
+        "commits_90d": 28,
         "complete": true
       },
       "team_activity": {
@@ -3268,8 +3268,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3433,8 +3433,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3552,7 +3552,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 63,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3563,7 +3563,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 75,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3574,7 +3574,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 23,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3585,7 +3585,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 27,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3596,7 +3596,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-billing-business-value.md",
         "line": 64,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3607,7 +3607,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 8,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3618,7 +3618,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 88,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3629,7 +3629,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 91,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3640,7 +3640,7 @@
       "evidence": {
         "path": "_posts/2021-12-27-GitHub-App-from-manifest.md",
         "line": 35,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3651,7 +3651,7 @@
       "evidence": {
         "path": "_posts/2025-12-20-Copilot-Agent-example.md",
         "line": 94,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3662,7 +3662,7 @@
       "evidence": {
         "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
         "line": 41,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     },
     {
@@ -3673,7 +3673,7 @@
       "evidence": {
         "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
         "line": 69,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "29b7a56eca4e55348c4d9102e30fe847229b3d7f"
       }
     }
   ],
