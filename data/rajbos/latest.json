@@ -2,7 +2,7 @@
   "schemaVersion": 14,
   "owner": "rajbos",
   "ownerType": "user",
-  "collectedAt": "2026-12-05T15:19:37.301Z",
+  "collectedAt": "2026-12-06T15:17:14.159Z",
   "repoCount": 148,
   "repos": [
     {
@@ -13,7 +13,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 6,
-      "collectedAt": "2026-12-05T15:01:20.962Z",
+      "collectedAt": "2026-12-06T15:01:31.664Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -983,11 +983,11 @@
       "name": "issue-comment-tag",
       "fullName": "devops-actions/issue-comment-tag",
       "isPrivate": false,
-      "pushedAt": "2026-12-01T01:36:14Z",
+      "pushedAt": "2026-12-05T23:45:47Z",
       "isTeamRepo": false,
       "defaultBranch": "main",
-      "sizeKb": 3931,
-      "collectedAt": "2026-12-05T15:01:46.709Z",
+      "sizeKb": 4018,
+      "collectedAt": "2026-12-06T15:01:57.253Z",
       "issues": {
         "open": 0,
         "closed": 12
@@ -995,9 +995,25 @@
       "pullRequests": {
         "open": 0,
         "closed": 57,
-        "merged": 458
+        "merged": 459
       },
       "pullRequestDetails": [
+        {
+          "number": 528,
+          "title": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
+          "state": "merged",
+          "createdAt": "2026-12-05T23:44:12Z",
+          "author": "dependabot",
+          "isCopilotAuthored": false,
+          "hasCopilotReview": false,
+          "linesAdded": 3,
+          "linesDeleted": 3,
+          "commentCount": 3,
+          "commitCount": 1,
+          "actionsMinutes": 7.67,
+          "timeToMergeHours": 0.03,
+          "mergedAt": "2026-12-05T23:45:46Z"
+        },
         {
           "number": 527,
           "title": "chore(deps): bump the github-actions group with 4 updates",
@@ -1141,25 +1157,42 @@
           "actionsMinutes": 5.67,
           "timeToMergeHours": 0.03,
           "mergedAt": "2026-10-01T14:20:08Z"
-        },
-        {
-          "number": 518,
-          "title": "chore(deps): bump the github-actions group with 12 updates",
-          "state": "merged",
-          "createdAt": "2026-10-01T01:36:28Z",
-          "author": "dependabot",
-          "isCopilotAuthored": false,
-          "hasCopilotReview": false,
-          "linesAdded": 12,
-          "linesDeleted": 12,
-          "commentCount": 2,
-          "commitCount": 1,
-          "actionsMinutes": 5.15,
-          "timeToMergeHours": 12.65,
-          "mergedAt": "2026-10-01T14:15:42Z"
         }
       ],
       "mergedPRTimeline": [
+        {
+          "number": 528,
+          "createdAt": "2026-12-05T23:44:12Z",
+          "mergedAt": "2026-12-05T23:45:46Z",
+          "author": "dependabot",
+          "isBotAuthor": true,
+          "isCopilotAuthored": false,
+          "timeToMergeHours": 0.03,
+          "closesIssues": [],
+          "linesAdded": 3,
+          "linesDeleted": 3,
+          "firstReviewAt": "2026-12-05T23:44:39Z",
+          "firstApprovalAt": "2026-12-05T23:44:39Z",
+          "reviewCount": 2,
+          "conversationCommentCount": 3,
+          "reviewThreadCount": 0,
+          "recentCommitDates": [
+            "2026-12-05T23:44:11Z"
+          ],
+          "totalCommitCount": 1,
+          "commitAuthorSamples": [
+            {
+              "authors": [
+                "dependabot[bot]"
+              ],
+              "authorCount": 1,
+              "complete": true
+            }
+          ],
+          "commitAuthorSampleTotalCount": 1,
+          "commitAuthorSampleComplete": true,
+          "changesRequestedCount": 0
+        },
         {
           "number": 527,
           "createdAt": "2026-12-01T01:34:48Z",
@@ -6553,7 +6586,7 @@
       "copilotAdoption": {
         "copilotAuthoredPRs": 12,
         "copilotReviewedPRs": 0,
-        "totalMergedPRs": 137,
+        "totalMergedPRs": 138,
         "totalDetailedPRs": 10,
         "humanMergedPRs": 11
       },
@@ -7500,12 +7533,12 @@
         },
         {
           "week": "2026-W49",
-          "prsOpened": 1,
-          "prsMerged": 1,
+          "prsOpened": 2,
+          "prsMerged": 2,
           "issuesOpened": 0,
           "issuesClosed": 0,
-          "linesAdded": 4,
-          "linesDeleted": 4
+          "linesAdded": 7,
+          "linesDeleted": 7
         }
       ]
     },
@@ -7513,11 +7546,11 @@
       "name": "load-available-actions",
       "fullName": "devops-actions/load-available-actions",
       "isPrivate": false,
-      "pushedAt": "2026-12-01T17:35:30Z",
+      "pushedAt": "2026-12-06T00:01:55Z",
       "isTeamRepo": false,
       "defaultBranch": "main",
-      "sizeKb": 8623,
-      "collectedAt": "2026-12-05T15:02:36.406Z",
+      "sizeKb": 8718,
+      "collectedAt": "2026-12-06T15:02:46.039Z",
       "issues": {
         "open": 3,
         "closed": 48
@@ -7525,9 +7558,25 @@
       "pullRequests": {
         "open": 0,
         "closed": 68,
-        "merged": 632
+        "merged": 633
       },
       "pullRequestDetails": [
+        {
+          "number": 754,
+          "title": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
+          "state": "merged",
+          "createdAt": "2026-12-05T23:53:48Z",
+          "author": "dependabot",
+          "isCopilotAuthored": false,
+          "hasCopilotReview": false,
+          "linesAdded": 3,
+          "linesDeleted": 3,
+          "commentCount": 3,
+          "commitCount": 1,
+          "actionsMinutes": 24.33,
+          "timeToMergeHours": 0.14,
+          "mergedAt": "2026-12-06T00:01:54Z"
+        },
         {
           "number": 752,
           "title": "chore(deps): bump the all-in-one group with 2 updates",
@@ -7671,25 +7720,42 @@
           "actionsMinutes": 12.4,
           "timeToMergeHours": 350.69,
           "mergedAt": "2026-11-16T07:45:31Z"
-        },
-        {
-          "number": 745,
-          "title": "chore(deps-dev): bump dotenv from 17.4.2 to 18.0.9",
-          "state": "merged",
-          "createdAt": "2026-11-01T17:04:11Z",
-          "author": "dependabot",
-          "isCopilotAuthored": false,
-          "hasCopilotReview": false,
-          "linesAdded": 8,
-          "linesDeleted": 5,
-          "commentCount": 2,
-          "commitCount": 1,
-          "actionsMinutes": 75.93,
-          "timeToMergeHours": 350.69,
-          "mergedAt": "2026-11-16T07:45:18Z"
         }
       ],
       "mergedPRTimeline": [
+        {
+          "number": 754,
+          "createdAt": "2026-12-05T23:53:48Z",
+          "mergedAt": "2026-12-06T00:01:54Z",
+          "author": "dependabot",
+          "isBotAuthor": true,
+          "isCopilotAuthored": false,
+          "timeToMergeHours": 0.14,
+          "closesIssues": [],
+          "linesAdded": 3,
+          "linesDeleted": 3,
+          "firstReviewAt": "2026-12-05T23:54:15Z",
+          "firstApprovalAt": "2026-12-05T23:54:15Z",
+          "reviewCount": 2,
+          "conversationCommentCount": 3,
+          "reviewThreadCount": 0,
+          "recentCommitDates": [
+            "2026-12-05T23:53:47Z"
+          ],
+          "totalCommitCount": 1,
+          "commitAuthorSamples": [
+            {
+              "authors": [
+                "dependabot[bot]"
+              ],
+              "authorCount": 1,
+              "complete": true
+            }
+          ],
+          "commitAuthorSampleTotalCount": 1,
+          "commitAuthorSampleComplete": true,
+          "changesRequestedCount": 0
+        },
         {
           "number": 752,
           "createdAt": "2026-12-01T17:27:18Z",
@@ -15934,7 +16000,7 @@
       "copilotAdoption": {
         "copilotAuthoredPRs": 44,
         "copilotReviewedPRs": 5,
-        "totalMergedPRs": 204,
+        "totalMergedPRs": 205,
         "totalDetailedPRs": 10,
         "humanMergedPRs": 31
       },
@@ -16895,12 +16961,12 @@
         },
         {
           "week": "2026-W49",
-          "prsOpened": 2,
-          "prsMerged": 2,
+          "prsOpened": 3,
+          "prsMerged": 3,
           "issuesOpened": 0,
           "issuesClosed": 0,
-          "linesAdded": 234,
-          "linesDeleted": 162
+          "linesAdded": 237,
+          "linesDeleted": 165
         }
       ]
     },
@@ -16912,7 +16978,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 17740,
-      "collectedAt": "2026-12-05T15:03:20.671Z",
+      "collectedAt": "2026-12-06T15:03:17.316Z",
       "issues": {
         "open": 1,
         "closed": 14
@@ -25435,7 +25501,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1257,
-      "collectedAt": "2026-12-05T15:03:33.676Z",
+      "collectedAt": "2026-12-06T15:03:28.390Z",
       "issues": {
         "open": 9,
         "closed": 14
@@ -29056,7 +29122,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1051,
-      "collectedAt": "2026-12-05T15:03:40.553Z",
+      "collectedAt": "2026-12-06T15:03:35.423Z",
       "issues": {
         "open": 14,
         "closed": 13
@@ -30475,7 +30541,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 370,
-      "collectedAt": "2026-12-05T15:03:53.274Z",
+      "collectedAt": "2026-12-06T15:03:45.409Z",
       "issues": {
         "open": 59,
         "closed": 86
@@ -33130,7 +33196,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 45,
-      "collectedAt": "2026-12-05T15:03:57.025Z",
+      "collectedAt": "2026-12-06T15:03:49.283Z",
       "issues": {
         "open": 1,
         "closed": 0
@@ -34114,7 +34180,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 7,
-      "collectedAt": "2026-12-05T15:03:58.606Z",
+      "collectedAt": "2026-12-06T15:03:50.599Z",
       "issues": {
         "open": 1,
         "closed": 3
@@ -35088,7 +35154,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 40,
-      "collectedAt": "2026-12-05T15:04:00.084Z",
+      "collectedAt": "2026-12-06T15:03:51.962Z",
       "issues": {
         "open": 2,
         "closed": 3
@@ -36062,7 +36128,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 117,
-      "collectedAt": "2026-12-05T15:04:09.595Z",
+      "collectedAt": "2026-12-06T15:04:01.228Z",
       "issues": {
         "open": 10,
         "closed": 102
@@ -39265,7 +39331,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 599,
-      "collectedAt": "2026-12-05T15:04:41.038Z",
+      "collectedAt": "2026-12-06T15:04:29.597Z",
       "issues": {
         "open": 4,
         "closed": 83
@@ -46185,7 +46251,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 304,
-      "collectedAt": "2026-12-05T15:04:42.388Z",
+      "collectedAt": "2026-12-06T15:04:30.782Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -47178,7 +47244,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 42354,
-      "collectedAt": "2026-12-05T15:04:48.940Z",
+      "collectedAt": "2026-12-06T15:04:36.412Z",
       "issues": {
         "open": 4,
         "closed": 13
@@ -48198,7 +48264,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 116,
-      "collectedAt": "2026-12-05T15:04:55.068Z",
+      "collectedAt": "2026-12-06T15:04:42.683Z",
       "issues": {
         "open": 4,
         "closed": 10
@@ -49629,7 +49695,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 26,
-      "collectedAt": "2026-12-05T15:04:56.413Z",
+      "collectedAt": "2026-12-06T15:04:43.578Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -50617,7 +50683,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 69,
-      "collectedAt": "2026-12-05T15:04:57.711Z",
+      "collectedAt": "2026-12-06T15:04:44.972Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -51616,7 +51682,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 17,
-      "collectedAt": "2026-12-05T15:04:59.458Z",
+      "collectedAt": "2026-12-06T15:04:46.178Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -52604,7 +52670,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 6448469,
-      "collectedAt": "2026-12-05T15:06:31.157Z",
+      "collectedAt": "2026-12-06T15:05:26.588Z",
       "issues": {
         "open": 2,
         "closed": 22
@@ -66657,7 +66723,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 11668,
-      "collectedAt": "2026-12-05T15:06:32.423Z",
+      "collectedAt": "2026-12-06T15:05:27.700Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -67645,7 +67711,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2,
-      "collectedAt": "2026-12-05T15:06:33.591Z",
+      "collectedAt": "2026-12-06T15:05:28.577Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -68633,7 +68699,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 92,
-      "collectedAt": "2026-12-05T15:06:34.735Z",
+      "collectedAt": "2026-12-06T15:05:29.674Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -69621,7 +69687,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 57,
-      "collectedAt": "2026-12-05T15:06:35.871Z",
+      "collectedAt": "2026-12-06T15:05:30.598Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -70605,11 +70671,11 @@
       "name": "ai-engineering-fluency",
       "fullName": "rajbos/ai-engineering-fluency",
       "isPrivate": false,
-      "pushedAt": "2026-12-05T08:21:54Z",
+      "pushedAt": "2026-12-06T08:22:15Z",
       "isTeamRepo": true,
       "defaultBranch": "main",
       "sizeKb": 36100,
-      "collectedAt": "2026-12-05T15:09:42.701Z",
+      "collectedAt": "2026-12-06T15:08:33.544Z",
       "issues": {
         "open": 61,
         "closed": 467
@@ -117454,9 +117520,9 @@
           "leadTimeHours": 529.93
         }
       ],
-      "committerCount": 7,
+      "committerCount": 6,
       "reviewerCount": 6,
-      "contributorCount": 11,
+      "contributorCount": 10,
       "dependentCount": 0,
       "copilotAgentMetrics": {
         "totalTasks": 8,
@@ -118426,7 +118492,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 739,
-      "collectedAt": "2026-12-05T15:09:44.023Z",
+      "collectedAt": "2026-12-06T15:08:34.607Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -119414,7 +119480,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 682,
-      "collectedAt": "2026-12-05T15:09:45.221Z",
+      "collectedAt": "2026-12-06T15:08:35.782Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -120412,7 +120478,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 39385,
-      "collectedAt": "2026-12-05T15:09:46.391Z",
+      "collectedAt": "2026-12-06T15:08:36.696Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -121400,7 +121466,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 2,
-      "collectedAt": "2026-12-05T15:09:47.559Z",
+      "collectedAt": "2026-12-06T15:08:37.650Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -122388,7 +122454,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 14,
-      "collectedAt": "2026-12-05T15:09:49.226Z",
+      "collectedAt": "2026-12-06T15:08:39.094Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -123435,7 +123501,7 @@
       "isTeamRepo": false,
       "defaultBranch": "trunk",
       "sizeKb": 101,
-      "collectedAt": "2026-12-05T15:09:50.419Z",
+      "collectedAt": "2026-12-06T15:08:40.085Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -124423,7 +124489,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 27,
-      "collectedAt": "2026-12-05T15:09:51.667Z",
+      "collectedAt": "2026-12-06T15:08:41.069Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -125411,7 +125477,7 @@
       "isTeamRepo": false,
       "defaultBranch": "trunk",
       "sizeKb": 27258,
-      "collectedAt": "2026-12-05T15:09:52.797Z",
+      "collectedAt": "2026-12-06T15:08:41.995Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -126399,7 +126465,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 14040,
-      "collectedAt": "2026-12-05T15:09:53.970Z",
+      "collectedAt": "2026-12-06T15:08:43.111Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -127387,7 +127453,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 28449,
-      "collectedAt": "2026-12-05T15:09:55.465Z",
+      "collectedAt": "2026-12-06T15:08:44.140Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -128375,7 +128441,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 45,
-      "collectedAt": "2026-12-05T15:09:56.663Z",
+      "collectedAt": "2026-12-06T15:08:45.109Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -129363,7 +129429,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 115,
-      "collectedAt": "2026-12-05T15:09:57.822Z",
+      "collectedAt": "2026-12-06T15:08:46.104Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -130351,7 +130417,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 7,
-      "collectedAt": "2026-12-05T15:09:59.223Z",
+      "collectedAt": "2026-12-06T15:08:47.414Z",
       "issues": {
         "open": 6,
         "closed": 0
@@ -131391,7 +131457,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 7,
-      "collectedAt": "2026-12-05T15:10:00.259Z",
+      "collectedAt": "2026-12-06T15:08:48.471Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -132379,7 +132445,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 8784,
-      "collectedAt": "2026-12-05T15:10:01.539Z",
+      "collectedAt": "2026-12-06T15:08:49.571Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -133367,7 +133433,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 348,
-      "collectedAt": "2026-12-05T15:10:10.510Z",
+      "collectedAt": "2026-12-06T15:08:55.914Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -135294,7 +135360,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2,
-      "collectedAt": "2026-12-05T15:10:11.747Z",
+      "collectedAt": "2026-12-06T15:08:56.924Z",
       "issues": {
         "open": 2,
         "closed": 0
@@ -136282,7 +136348,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 484,
-      "collectedAt": "2026-12-05T15:10:22.034Z",
+      "collectedAt": "2026-12-06T15:09:08.245Z",
       "issues": {
         "open": 6,
         "closed": 22
@@ -137611,7 +137677,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1113,
-      "collectedAt": "2026-12-05T15:10:25.197Z",
+      "collectedAt": "2026-12-06T15:09:10.708Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -138885,7 +138951,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2,
-      "collectedAt": "2026-12-05T15:10:26.396Z",
+      "collectedAt": "2026-12-06T15:09:11.600Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -139873,7 +139939,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:10:27.521Z",
+      "collectedAt": "2026-12-06T15:09:12.777Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -140861,7 +140927,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3,
-      "collectedAt": "2026-12-05T15:10:28.710Z",
+      "collectedAt": "2026-12-06T15:09:13.877Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -141849,7 +141915,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:10:29.702Z",
+      "collectedAt": "2026-12-06T15:09:14.776Z",
       "issues": {
         "open": 2,
         "closed": 0
@@ -142837,7 +142903,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2450,
-      "collectedAt": "2026-12-05T15:10:31.361Z",
+      "collectedAt": "2026-12-06T15:09:16.377Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -143896,7 +143962,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:10:32.500Z",
+      "collectedAt": "2026-12-06T15:09:17.239Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -144884,7 +144950,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 13124,
-      "collectedAt": "2026-12-05T15:10:33.625Z",
+      "collectedAt": "2026-12-06T15:09:18.473Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -145872,7 +145938,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 160,
-      "collectedAt": "2026-12-05T15:10:35.972Z",
+      "collectedAt": "2026-12-06T15:09:21.024Z",
       "issues": {
         "open": 2,
         "closed": 3
@@ -146860,7 +146926,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:10:37.158Z",
+      "collectedAt": "2026-12-06T15:09:22.139Z",
       "issues": {
         "open": 2,
         "closed": 0
@@ -147848,7 +147914,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 8,
-      "collectedAt": "2026-12-05T15:10:38.289Z",
+      "collectedAt": "2026-12-06T15:09:23.056Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -148836,7 +148902,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 4,
-      "collectedAt": "2026-12-05T15:10:39.375Z",
+      "collectedAt": "2026-12-06T15:09:24.222Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -149824,7 +149890,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 30,
-      "collectedAt": "2026-12-05T15:10:42.485Z",
+      "collectedAt": "2026-12-06T15:09:27.297Z",
       "issues": {
         "open": 0,
         "closed": 1
@@ -150981,7 +151047,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 4818,
-      "collectedAt": "2026-12-05T15:10:44.222Z",
+      "collectedAt": "2026-12-06T15:09:28.839Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -152018,7 +152084,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:10:45.374Z",
+      "collectedAt": "2026-12-06T15:09:29.793Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -153006,7 +153072,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 829,
-      "collectedAt": "2026-12-05T15:10:55.200Z",
+      "collectedAt": "2026-12-06T15:09:38.665Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -154260,7 +154326,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 33,
-      "collectedAt": "2026-12-05T15:10:56.336Z",
+      "collectedAt": "2026-12-06T15:09:39.573Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -155248,7 +155314,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 29,
-      "collectedAt": "2026-12-05T15:10:57.875Z",
+      "collectedAt": "2026-12-06T15:09:41.134Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -156285,7 +156351,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 33,
-      "collectedAt": "2026-12-05T15:10:59.129Z",
+      "collectedAt": "2026-12-06T15:09:42.416Z",
       "issues": {
         "open": 2,
         "closed": 0
@@ -157292,7 +157358,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 198,
-      "collectedAt": "2026-12-05T15:11:05.139Z",
+      "collectedAt": "2026-12-06T15:09:48.377Z",
       "issues": {
         "open": 2,
         "closed": 0
@@ -159737,7 +159803,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 15,
-      "collectedAt": "2026-12-05T15:11:06.326Z",
+      "collectedAt": "2026-12-06T15:09:49.485Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -160725,7 +160791,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 97,
-      "collectedAt": "2026-12-05T15:11:07.679Z",
+      "collectedAt": "2026-12-06T15:09:50.606Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -161732,7 +161798,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1821,
-      "collectedAt": "2026-12-05T15:11:45.098Z",
+      "collectedAt": "2026-12-06T15:10:10.913Z",
       "issues": {
         "open": 5,
         "closed": 18
@@ -168687,7 +168753,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 10253,
-      "collectedAt": "2026-12-05T15:11:47.935Z",
+      "collectedAt": "2026-12-06T15:10:13.314Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -169699,7 +169765,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 1322,
-      "collectedAt": "2026-12-05T15:11:49.052Z",
+      "collectedAt": "2026-12-06T15:10:14.426Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -170687,7 +170753,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1,
-      "collectedAt": "2026-12-05T15:11:50.270Z",
+      "collectedAt": "2026-12-06T15:10:15.393Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -171675,7 +171741,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1145,
-      "collectedAt": "2026-12-05T15:11:51.624Z",
+      "collectedAt": "2026-12-06T15:10:16.479Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -172663,7 +172729,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1245,
-      "collectedAt": "2026-12-05T15:12:15.329Z",
+      "collectedAt": "2026-12-06T15:10:40.580Z",
       "issues": {
         "open": 0,
         "closed": 7
@@ -179694,7 +179760,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3,
-      "collectedAt": "2026-12-05T15:12:16.428Z",
+      "collectedAt": "2026-12-06T15:10:41.705Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -180682,7 +180748,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3,
-      "collectedAt": "2026-12-05T15:12:17.685Z",
+      "collectedAt": "2026-12-06T15:10:42.688Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -181670,7 +181736,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2,
-      "collectedAt": "2026-12-05T15:12:19.076Z",
+      "collectedAt": "2026-12-06T15:10:43.767Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -182658,7 +182724,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 155,
-      "collectedAt": "2026-12-05T15:12:24.088Z",
+      "collectedAt": "2026-12-06T15:10:48.862Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -184604,7 +184670,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 3,
-      "collectedAt": "2026-12-05T15:12:25.226Z",
+      "collectedAt": "2026-12-06T15:10:49.804Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -185592,7 +185658,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 520,
-      "collectedAt": "2026-12-05T15:12:26.472Z",
+      "collectedAt": "2026-12-06T15:10:50.805Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -186580,7 +186646,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 29,
-      "collectedAt": "2026-12-05T15:12:27.713Z",
+      "collectedAt": "2026-12-06T15:10:51.834Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -187568,7 +187634,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 39,
-      "collectedAt": "2026-12-05T15:12:29.809Z",
+      "collectedAt": "2026-12-06T15:10:52.973Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -188552,11 +188618,11 @@
       "name": "GitHub-ratelimit-research",
       "fullName": "rajbos/GitHub-ratelimit-research",
       "isPrivate": false,
-      "pushedAt": "2026-12-05T14:46:37Z",
+      "pushedAt": "2026-12-06T14:47:03Z",
       "isTeamRepo": false,
       "defaultBranch": "main",
-      "sizeKb": 58188,
-      "collectedAt": "2026-12-05T15:12:39.384Z",
+      "sizeKb": 60275,
+      "collectedAt": "2026-12-06T15:11:02.834Z",
       "issues": {
         "open": 1,
         "closed": 160
@@ -191916,7 +191982,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 128,
-      "collectedAt": "2026-12-05T15:12:40.948Z",
+      "collectedAt": "2026-12-06T15:11:03.729Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -192904,7 +192970,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 921,
-      "collectedAt": "2026-12-05T15:12:42.011Z",
+      "collectedAt": "2026-12-06T15:11:04.689Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -193892,7 +193958,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 111854,
-      "collectedAt": "2026-12-05T15:12:43.153Z",
+      "collectedAt": "2026-12-06T15:11:05.843Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -194880,7 +194946,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 146,
-      "collectedAt": "2026-12-05T15:12:44.169Z",
+      "collectedAt": "2026-12-06T15:11:06.809Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -195868,7 +195934,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:12:45.068Z",
+      "collectedAt": "2026-12-06T15:11:07.684Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -196856,7 +196922,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 25,
-      "collectedAt": "2026-12-05T15:12:46.238Z",
+      "collectedAt": "2026-12-06T15:11:08.717Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -197844,7 +197910,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 4,
-      "collectedAt": "2026-12-05T15:12:47.283Z",
+      "collectedAt": "2026-12-06T15:11:09.832Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -198832,7 +198898,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3,
-      "collectedAt": "2026-12-05T15:12:48.608Z",
+      "collectedAt": "2026-12-06T15:11:11.127Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -199820,7 +199886,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 43,
-      "collectedAt": "2026-12-05T15:12:49.757Z",
+      "collectedAt": "2026-12-06T15:11:12.126Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -200808,7 +200874,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1952,
-      "collectedAt": "2026-12-05T15:12:51.341Z",
+      "collectedAt": "2026-12-06T15:11:13.810Z",
       "issues": {
         "open": 2,
         "closed": 2
@@ -201796,7 +201862,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 59,
-      "collectedAt": "2026-12-05T15:12:52.551Z",
+      "collectedAt": "2026-12-06T15:11:14.756Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -202784,7 +202850,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 41138,
-      "collectedAt": "2026-12-05T15:13:57.971Z",
+      "collectedAt": "2026-12-06T15:12:16.886Z",
       "issues": {
         "open": 10,
         "closed": 151
@@ -221147,7 +221213,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 113311,
-      "collectedAt": "2026-12-05T15:13:59.194Z",
+      "collectedAt": "2026-12-06T15:12:18.165Z",
       "issues": {
         "open": 2,
         "closed": 0
@@ -222135,7 +222201,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 231,
-      "collectedAt": "2026-12-05T15:14:00.622Z",
+      "collectedAt": "2026-12-06T15:12:19.416Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -223123,7 +223189,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3839,
-      "collectedAt": "2026-12-05T15:14:01.598Z",
+      "collectedAt": "2026-12-06T15:12:20.265Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -224111,7 +224177,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 46,
-      "collectedAt": "2026-12-05T15:14:04.010Z",
+      "collectedAt": "2026-12-06T15:12:23.331Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -225417,7 +225483,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 4192,
-      "collectedAt": "2026-12-05T15:14:05.218Z",
+      "collectedAt": "2026-12-06T15:12:24.469Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -226415,7 +226481,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 732,
-      "collectedAt": "2026-12-05T15:14:11.053Z",
+      "collectedAt": "2026-12-06T15:12:29.955Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -228555,7 +228621,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2272,
-      "collectedAt": "2026-12-05T15:14:12.135Z",
+      "collectedAt": "2026-12-06T15:12:30.865Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -229543,7 +229609,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 70,
-      "collectedAt": "2026-12-05T15:14:13.236Z",
+      "collectedAt": "2026-12-06T15:12:31.886Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -230531,7 +230597,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 21263,
-      "collectedAt": "2026-12-05T15:14:14.474Z",
+      "collectedAt": "2026-12-06T15:12:32.901Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -231519,7 +231585,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 151,
-      "collectedAt": "2026-12-05T15:14:16.036Z",
+      "collectedAt": "2026-12-06T15:12:34.527Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -232564,7 +232630,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 50,
-      "collectedAt": "2026-12-05T15:14:19.709Z",
+      "collectedAt": "2026-12-06T15:12:37.847Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -233921,7 +233987,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 36,
-      "collectedAt": "2026-12-05T15:14:21.114Z",
+      "collectedAt": "2026-12-06T15:12:39.215Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -234909,7 +234975,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 338,
-      "collectedAt": "2026-12-05T15:14:22.257Z",
+      "collectedAt": "2026-12-06T15:12:40.241Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -235897,7 +235963,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3327,
-      "collectedAt": "2026-12-05T15:14:27.365Z",
+      "collectedAt": "2026-12-06T15:12:45.253Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -237465,7 +237531,7 @@
       "isTeamRepo": false,
       "defaultBranch": "gh-pages",
       "sizeKb": 31,
-      "collectedAt": "2026-12-05T15:14:28.662Z",
+      "collectedAt": "2026-12-06T15:12:46.184Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -238453,7 +238519,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 828,
-      "collectedAt": "2026-12-05T15:14:37.525Z",
+      "collectedAt": "2026-12-06T15:12:55.722Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -239651,7 +239717,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 8,
-      "collectedAt": "2026-12-05T15:14:38.971Z",
+      "collectedAt": "2026-12-06T15:12:56.948Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -240658,7 +240724,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 64,
-      "collectedAt": "2026-12-05T15:14:41.686Z",
+      "collectedAt": "2026-12-06T15:12:59.648Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -242088,7 +242154,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 9,
-      "collectedAt": "2026-12-05T15:14:42.795Z",
+      "collectedAt": "2026-12-06T15:13:00.614Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -243076,7 +243142,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 979,
-      "collectedAt": "2026-12-05T15:15:21.726Z",
+      "collectedAt": "2026-12-06T15:13:26.797Z",
       "issues": {
         "open": 0,
         "closed": 29
@@ -249912,7 +249978,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 168104,
-      "collectedAt": "2026-12-05T15:15:38.047Z",
+      "collectedAt": "2026-12-06T15:13:42.007Z",
       "issues": {
         "open": 0,
         "closed": 2
@@ -253617,7 +253683,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 54,
-      "collectedAt": "2026-12-05T15:15:40.143Z",
+      "collectedAt": "2026-12-06T15:13:43.239Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -253645,17 +253711,16 @@
       "contributorCount": 2,
       "dependentCount": 0,
       "copilotAgentMetrics": {
-        "totalTasks": 1,
+        "totalTasks": 0,
         "completedTasks": 0,
         "failedTasks": 0,
         "cancelledTasks": 0,
         "timedOutTasks": 0,
-        "activeTasksCount": 1,
-        "totalSessions": 1,
-        "cloudAgentSessions": 1,
+        "activeTasksCount": 0,
+        "totalSessions": 0,
+        "cloudAgentSessions": 0,
         "cliRemoteSessions": 0,
         "totalCreditsUsed": 0,
-        "lastTaskAt": "2026-11-06T14:58:12.417041651Z",
         "agentCreatedPRs": 0,
         "agentActionsMinutes": 0
       },
@@ -254606,7 +254671,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 72,
-      "collectedAt": "2026-12-05T15:15:41.453Z",
+      "collectedAt": "2026-12-06T15:13:44.369Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -255594,7 +255659,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 78224,
-      "collectedAt": "2026-12-05T15:15:42.573Z",
+      "collectedAt": "2026-12-06T15:13:45.323Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -256582,7 +256647,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 6270,
-      "collectedAt": "2026-12-05T15:15:43.862Z",
+      "collectedAt": "2026-12-06T15:13:46.359Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -257570,7 +257635,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 123481,
-      "collectedAt": "2026-12-05T15:15:46.895Z",
+      "collectedAt": "2026-12-06T15:13:48.682Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -258842,7 +258907,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 19018,
-      "collectedAt": "2026-12-05T15:15:48.352Z",
+      "collectedAt": "2026-12-06T15:13:49.646Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -259830,7 +259895,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 4123,
-      "collectedAt": "2026-12-05T15:15:49.464Z",
+      "collectedAt": "2026-12-06T15:13:50.617Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -260818,7 +260883,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:15:50.441Z",
+      "collectedAt": "2026-12-06T15:13:51.624Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -261806,7 +261871,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 46,
-      "collectedAt": "2026-12-05T15:15:51.683Z",
+      "collectedAt": "2026-12-06T15:13:52.550Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -262794,7 +262859,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 13,
-      "collectedAt": "2026-12-05T15:15:52.984Z",
+      "collectedAt": "2026-12-06T15:13:54.273Z",
       "issues": {
         "open": 0,
         "closed": 4
@@ -263792,7 +263857,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 9,
-      "collectedAt": "2026-12-05T15:15:54.265Z",
+      "collectedAt": "2026-12-06T15:13:55.333Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -264780,7 +264845,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 49495,
-      "collectedAt": "2026-12-05T15:15:55.419Z",
+      "collectedAt": "2026-12-06T15:13:56.356Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -265768,7 +265833,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 52,
-      "collectedAt": "2026-12-05T15:15:57.065Z",
+      "collectedAt": "2026-12-06T15:13:57.784Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -266888,7 +266953,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 20536,
-      "collectedAt": "2026-12-05T15:15:58.700Z",
+      "collectedAt": "2026-12-06T15:13:59.194Z",
       "issues": {
         "open": 1,
         "closed": 0
@@ -267886,7 +267951,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 35,
-      "collectedAt": "2026-12-05T15:15:59.860Z",
+      "collectedAt": "2026-12-06T15:14:00.128Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -268874,7 +268939,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 55879,
-      "collectedAt": "2026-12-05T15:16:01.211Z",
+      "collectedAt": "2026-12-06T15:14:01.072Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -269862,7 +269927,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 958,
-      "collectedAt": "2026-12-05T15:16:02.252Z",
+      "collectedAt": "2026-12-06T15:14:02.240Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -270850,7 +270915,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1444,
-      "collectedAt": "2026-12-05T15:16:10.363Z",
+      "collectedAt": "2026-12-06T15:14:08.681Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -272359,7 +272424,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 22,
-      "collectedAt": "2026-12-05T15:16:11.969Z",
+      "collectedAt": "2026-12-06T15:14:10.137Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -273406,7 +273471,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1134,
-      "collectedAt": "2026-12-05T15:16:13.221Z",
+      "collectedAt": "2026-12-06T15:14:11.275Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -274394,7 +274459,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 1078,
-      "collectedAt": "2026-12-05T15:16:15.541Z",
+      "collectedAt": "2026-12-06T15:14:12.732Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -275514,7 +275579,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 996,
-      "collectedAt": "2026-12-05T15:16:16.694Z",
+      "collectedAt": "2026-12-06T15:14:13.721Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -276502,7 +276567,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 0,
-      "collectedAt": "2026-12-05T15:16:17.641Z",
+      "collectedAt": "2026-12-06T15:14:14.703Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -277490,7 +277555,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 4910,
-      "collectedAt": "2026-12-05T15:16:19.167Z",
+      "collectedAt": "2026-12-06T15:14:16.079Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -278478,7 +278543,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 39,
-      "collectedAt": "2026-12-05T15:16:20.347Z",
+      "collectedAt": "2026-12-06T15:14:17.237Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -279476,7 +279541,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 12290,
-      "collectedAt": "2026-12-05T15:16:21.372Z",
+      "collectedAt": "2026-12-06T15:14:18.294Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -280450,7 +280515,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 158,
-      "collectedAt": "2026-12-05T15:16:22.726Z",
+      "collectedAt": "2026-12-06T15:14:19.468Z",
       "issues": {
         "open": 6,
         "closed": 5
@@ -281424,7 +281489,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 722,
-      "collectedAt": "2026-12-05T15:16:30.550Z",
+      "collectedAt": "2026-12-06T15:14:28.432Z",
       "issues": {
         "open": 3,
         "closed": 17
@@ -284136,7 +284201,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 131795,
-      "collectedAt": "2026-12-05T15:18:08.814Z",
+      "collectedAt": "2026-12-06T15:15:45.208Z",
       "issues": {
         "open": 11,
         "closed": 183
@@ -307557,7 +307622,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 2336,
-      "collectedAt": "2026-12-05T15:18:10.528Z",
+      "collectedAt": "2026-12-06T15:15:46.547Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -308562,7 +308627,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 3803,
-      "collectedAt": "2026-12-05T15:18:12.487Z",
+      "collectedAt": "2026-12-06T15:15:48.192Z",
       "issues": {
         "open": 1,
         "closed": 0
@@ -309536,7 +309601,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 94,
-      "collectedAt": "2026-12-05T15:18:18.816Z",
+      "collectedAt": "2026-12-06T15:15:54.199Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -309655,7 +309720,7 @@
           "linesDeleted": 1,
           "commentCount": 0,
           "commitCount": 1,
-          "actionsMinutes": 0.07,
+          "actionsMinutes": 0,
           "timeToMergeHours": 18.5,
           "mergedAt": "2026-02-10T17:35:27Z"
         },
@@ -311214,7 +311279,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 16,
-      "collectedAt": "2026-12-05T15:18:20.652Z",
+      "collectedAt": "2026-12-06T15:15:55.631Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -312249,7 +312314,7 @@
       "isTeamRepo": false,
       "defaultBranch": "main",
       "sizeKb": 4152,
-      "collectedAt": "2026-12-05T15:18:22.131Z",
+      "collectedAt": "2026-12-06T15:15:56.665Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -313223,7 +313288,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 1168,
-      "collectedAt": "2026-12-05T15:18:24.436Z",
+      "collectedAt": "2026-12-06T15:15:59.195Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -314225,7 +314290,7 @@
       "isTeamRepo": false,
       "defaultBranch": "master",
       "sizeKb": 29467,
-      "collectedAt": "2026-12-05T15:18:25.757Z",
+      "collectedAt": "2026-12-06T15:16:00.274Z",
       "issues": {
         "open": 0,
         "closed": 0
@@ -316122,12 +316187,12 @@
     },
     {
       "week": "2026-W49",
-      "prsOpened": 51,
-      "prsMerged": 61,
+      "prsOpened": 53,
+      "prsMerged": 63,
       "issuesOpened": 65,
       "issuesClosed": 10,
-      "linesAdded": 27853,
-      "linesDeleted": 4628
+      "linesAdded": 27859,
+      "linesDeleted": 4634
     }
   ],
   "dataSource": "fresh",
