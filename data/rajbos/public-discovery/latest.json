@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:27:14.000Z",
+  "generated_at": "2026-12-07T18:42:33.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -972,10 +972,9 @@
           "loc": 3869
         }
       ],
-      "commits_30d": 413,
-      "commits_90d": 986,
+      "commits_30d": 410,
+      "commits_90d": 977,
       "commits_90d_trend": [
-        9,
         0,
         10,
         21,
@@ -1064,6 +1063,7 @@
         1,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 29,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 301,
       "activity": {
-        "commits_30d": 413,
-        "commits_90d": 1008,
+        "commits_30d": 410,
+        "commits_90d": 977,
         "complete": true
       },
       "team_activity": {
@@ -1247,9 +1247,8 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 8,
+      "commits_90d": 7,
       "commits_90d_trend": [
-        1,
         0,
         0,
         0,
@@ -1271,6 +1270,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1673,10 +1673,9 @@
           "loc": 55
         }
       ],
-      "commits_30d": 2,
-      "commits_90d": 7,
+      "commits_30d": 0,
+      "commits_90d": 4,
       "commits_90d_trend": [
-        3,
         0,
         0,
         0,
@@ -1737,6 +1736,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -1773,8 +1773,8 @@
       "produces_count": 1,
       "consumes_count": 2,
       "activity": {
-        "commits_30d": 2,
-        "commits_90d": 7,
+        "commits_30d": 0,
+        "commits_90d": 4,
         "complete": true
       },
       "team_activity": {
@@ -1842,7 +1842,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1894,6 +1893,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -1996,7 +1996,6 @@
         0,
         0,
         0,
-        0,
         9,
         0,
         0,
@@ -2063,6 +2062,7 @@
         1,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2113,7 +2113,6 @@
       "commits_30d": 17,
       "commits_90d": 29,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2202,6 +2201,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2267,7 +2267,6 @@
         0,
         0,
         0,
-        0,
         4,
         0,
         0,
@@ -2304,6 +2303,7 @@
         0,
         10,
         3,
+        0,
         0,
         0,
         0,
@@ -2396,10 +2396,9 @@
           "loc": 187
         }
       ],
-      "commits_30d": 50,
-      "commits_90d": 335,
+      "commits_30d": 48,
+      "commits_90d": 323,
       "commits_90d_trend": [
-        12,
         1,
         12,
         8,
@@ -2488,6 +2487,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -2496,8 +2496,8 @@
       "produces_count": 11,
       "consumes_count": 56,
       "activity": {
-        "commits_30d": 50,
-        "commits_90d": 343,
+        "commits_30d": 48,
+        "commits_90d": 323,
         "complete": true
       },
       "team_activity": {
@@ -2510,7 +2510,7 @@
         "unknown_reason": "No explicit team author emails configured"
       },
       "attention": {
-        "activity": "high",
+        "activity": "medium",
         "priority": "high",
         "reasons": [
           "AI files exceed the configured lag threshold"
@@ -2557,8 +2557,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2737,9 +2737,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2833,8 +2833,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2967,8 +2967,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -3104,7 +3104,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -3188,6 +3187,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3260,8 +3260,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3425,8 +3425,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
