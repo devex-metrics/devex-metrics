@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T17:39:39.000Z",
+  "generated_at": "2026-12-08T18:03:04.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,25 +941,25 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "fc99561ddbe9718a3a42b2fa8fe818b48307d1d6",
-      "files": 1451,
-      "bytes": 27972672,
-      "source_loc": 286559,
+      "head_sha": "738849ed3e17ffd97d8d3b1592965b23eb267139",
+      "files": 1641,
+      "bytes": 30059709,
+      "source_loc": 318705,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 714,
-          "loc": 234191
+          "files": 846,
+          "loc": 263543
         },
         {
           "name": "JavaScript",
-          "files": 93,
-          "loc": 28227
+          "files": 110,
+          "loc": 30198
         },
         {
           "name": "CSS",
-          "files": 20,
-          "loc": 10103
+          "files": 21,
+          "loc": 10539
         },
         {
           "name": "Python",
@@ -969,27 +969,12 @@
         {
           "name": "C#",
           "files": 23,
-          "loc": 3874
+          "loc": 3869
         }
       ],
-      "commits_30d": 155,
-      "commits_90d": 935,
+      "commits_30d": 405,
+      "commits_90d": 977,
       "commits_90d_trend": [
-        0,
-        0,
-        2,
-        11,
-        20,
-        40,
-        26,
-        22,
-        23,
-        0,
-        51,
-        9,
-        80,
-        9,
-        0,
         10,
         21,
         67,
@@ -1050,7 +1035,7 @@
         8,
         3,
         5,
-        5,
+        7,
         2,
         0,
         6,
@@ -1064,16 +1049,31 @@
         0,
         0,
         10,
-        1
+        37,
+        8,
+        72,
+        27,
+        2,
+        0,
+        88,
+        72,
+        27,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "contributor_count": 29,
       "adr_count": 15,
-      "manifest_count": 13,
-      "produces_count": 32,
-      "consumes_count": 294,
+      "manifest_count": 14,
+      "produces_count": 34,
+      "consumes_count": 301,
       "activity": {
-        "commits_30d": 155,
-        "commits_90d": 935,
+        "commits_30d": 408,
+        "commits_90d": 977,
         "complete": true
       },
       "team_activity": {
@@ -1247,23 +1247,8 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 12,
+      "commits_90d": 7,
       "commits_90d_trend": [
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        0,
         0,
         0,
         0,
@@ -1338,6 +1323,21 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 14,
@@ -1347,7 +1347,7 @@
       "consumes_count": 3,
       "activity": {
         "commits_30d": 0,
-        "commits_90d": 12,
+        "commits_90d": 7,
         "complete": true
       },
       "team_activity": {
@@ -1522,6 +1522,140 @@
       }
     },
     {
+      "full_name": "rajbos/Azure-scripts",
+      "head_sha": "89ac4520a17225d65ddd562d09c6d220d9da4a8f",
+      "files": 2,
+      "bytes": 3595,
+      "source_loc": 71,
+      "languages": [
+        {
+          "name": "PowerShell",
+          "files": 1,
+          "loc": 71
+        }
+      ],
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commits_90d_trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributor_count": 2,
+      "adr_count": 0,
+      "manifest_count": 0,
+      "produces_count": 0,
+      "consumes_count": 0,
+      "activity": {
+        "commits_30d": 0,
+        "commits_90d": 0,
+        "complete": true
+      },
+      "team_activity": {
+        "commits_30d": null,
+        "commits_90d": null,
+        "complete": false,
+        "available": false,
+        "matching": "unavailable",
+        "commit_count": null,
+        "unknown_reason": "No explicit team author emails configured"
+      },
+      "attention": {
+        "activity": "low",
+        "priority": "medium",
+        "reasons": [
+          "No AI files discovered"
+        ]
+      }
+    },
+    {
       "full_name": "rajbos/create-github-app-from-manifest",
       "head_sha": "395235e6553ec4025bb9cc66f46f920731b781fb",
       "files": 13,
@@ -1539,26 +1673,11 @@
           "loc": 55
         }
       ],
-      "commits_30d": 2,
-      "commits_90d": 7,
+      "commits_30d": 0,
+      "commits_90d": 4,
       "commits_90d_trend": [
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        0,
-        0,
-        0,
         2,
         0,
         0,
@@ -1616,6 +1735,21 @@
         0,
         0,
         2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -1639,8 +1773,8 @@
       "produces_count": 1,
       "consumes_count": 2,
       "activity": {
-        "commits_30d": 2,
-        "commits_90d": 7,
+        "commits_30d": 0,
+        "commits_90d": 4,
         "complete": true
       },
       "team_activity": {
@@ -1707,21 +1841,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         2,
         0,
         0,
@@ -1775,6 +1894,21 @@
         3,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -1806,9 +1940,9 @@
     },
     {
       "full_name": "rajbos/GHAzDo-widget",
-      "head_sha": "5f4de23d7e1c9623f3a416ab3b170c77e74240da",
+      "head_sha": "784e6350f080beda728239ca681d7db8d2159592",
       "files": 61,
-      "bytes": 1424364,
+      "bytes": 1426189,
       "source_loc": 5758,
       "languages": [
         {
@@ -1837,24 +1971,9 @@
           "loc": 119
         }
       ],
-      "commits_30d": 6,
-      "commits_90d": 19,
+      "commits_30d": 1,
+      "commits_90d": 16,
       "commits_90d_trend": [
-        0,
-        0,
-        0,
-        4,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -1929,6 +2048,21 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -1937,8 +2071,8 @@
       "produces_count": 4,
       "consumes_count": 33,
       "activity": {
-        "commits_30d": 6,
-        "commits_90d": 19,
+        "commits_30d": 1,
+        "commits_90d": 16,
         "complete": true
       },
       "team_activity": {
@@ -1960,10 +2094,10 @@
     },
     {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
-      "head_sha": "8d0edcebdd22fe59715807d42225d0e4d1b60125",
-      "files": 69,
-      "bytes": 466646,
-      "source_loc": 5152,
+      "head_sha": "0b198635aab73e06a1a33236f340b4a8c55a7f5a",
+      "files": 70,
+      "bytes": 484704,
+      "source_loc": 5331,
       "languages": [
         {
           "name": "C#",
@@ -1972,28 +2106,13 @@
         },
         {
           "name": "PowerShell",
-          "files": 2,
-          "loc": 645
+          "files": 3,
+          "loc": 824
         }
       ],
-      "commits_30d": 10,
-      "commits_90d": 22,
+      "commits_30d": 17,
+      "commits_90d": 29,
       "commits_90d_trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -2068,6 +2187,21 @@
         1,
         0,
         0,
+        0,
+        0,
+        8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2076,8 +2210,8 @@
       "produces_count": 5,
       "consumes_count": 32,
       "activity": {
-        "commits_30d": 10,
-        "commits_90d": 22,
+        "commits_30d": 17,
+        "commits_90d": 29,
         "complete": true
       },
       "team_activity": {
@@ -2091,10 +2225,8 @@
       },
       "attention": {
         "activity": "medium",
-        "priority": "high",
-        "reasons": [
-          "AI files exceed the configured lag threshold"
-        ]
+        "priority": "low",
+        "reasons": []
       }
     },
     {
@@ -2110,24 +2242,9 @@
           "loc": 2013
         }
       ],
-      "commits_30d": 13,
+      "commits_30d": 0,
       "commits_90d": 17,
       "commits_90d_trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -2202,6 +2319,21 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 5,
@@ -2210,7 +2342,7 @@
       "produces_count": 1,
       "consumes_count": 12,
       "activity": {
-        "commits_30d": 13,
+        "commits_30d": 0,
         "commits_90d": 17,
         "complete": true
       },
@@ -2224,8 +2356,8 @@
         "unknown_reason": "No explicit team author emails configured"
       },
       "attention": {
-        "activity": "medium",
-        "priority": "high",
+        "activity": "low",
+        "priority": "medium",
         "reasons": [
           "No AI files discovered"
         ]
@@ -2233,20 +2365,20 @@
     },
     {
       "full_name": "rajbos/Jarvis",
-      "head_sha": "c18cf87e6d79bd988e6448e3b197d980628604b2",
-      "files": 417,
-      "bytes": 4922723,
-      "source_loc": 88264,
+      "head_sha": "b7599670a6e88808bff5071c7c440ad1c27bd3a4",
+      "files": 552,
+      "bytes": 6140936,
+      "source_loc": 90817,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 339,
-          "loc": 79216
+          "files": 348,
+          "loc": 81762
         },
         {
           "name": "CSS",
           "files": 3,
-          "loc": 7207
+          "loc": 7214
         },
         {
           "name": "JavaScript",
@@ -2264,24 +2396,9 @@
           "loc": 187
         }
       ],
-      "commits_30d": 66,
-      "commits_90d": 386,
+      "commits_30d": 47,
+      "commits_90d": 322,
       "commits_90d_trend": [
-        0,
-        0,
-        0,
-        6,
-        0,
-        28,
-        2,
-        9,
-        1,
-        0,
-        15,
-        0,
-        8,
-        12,
-        1,
         12,
         8,
         0,
@@ -2356,16 +2473,31 @@
         0,
         0,
         7,
+        9,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 7,
-      "adr_count": 0,
+      "adr_count": 2,
       "manifest_count": 1,
       "produces_count": 11,
-      "consumes_count": 55,
+      "consumes_count": 56,
       "activity": {
-        "commits_30d": 66,
-        "commits_90d": 386,
+        "commits_30d": 47,
+        "commits_90d": 322,
         "complete": true
       },
       "team_activity": {
@@ -2378,7 +2510,7 @@
         "unknown_reason": "No explicit team author emails configured"
       },
       "attention": {
-        "activity": "high",
+        "activity": "medium",
         "priority": "high",
         "reasons": [
           "AI files exceed the configured lag threshold"
@@ -2424,22 +2556,22 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -2542,7 +2674,7 @@
           "loc": 313
         }
       ],
-      "commits_30d": 6,
+      "commits_30d": 5,
       "commits_90d": 6,
       "commits_90d_trend": [
         0,
@@ -2604,23 +2736,23 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -2700,22 +2832,22 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -2811,23 +2943,8 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 4,
+      "commits_90d": 2,
       "commits_90d_trend": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -2902,6 +3019,21 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -2911,7 +3043,7 @@
       "consumes_count": 26,
       "activity": {
         "commits_30d": 0,
-        "commits_90d": 4,
+        "commits_90d": 2,
         "complete": true
       },
       "team_activity": {
@@ -2933,9 +3065,9 @@
     },
     {
       "full_name": "rajbos/rajbos.github.io",
-      "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894",
+      "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea",
       "files": 753,
-      "bytes": 183351848,
+      "bytes": 183363870,
       "source_loc": 1667,
       "languages": [
         {
@@ -2964,24 +3096,9 @@
           "loc": 1
         }
       ],
-      "commits_30d": 0,
-      "commits_90d": 28,
+      "commits_30d": 19,
+      "commits_90d": 40,
       "commits_90d_trend": [
-        7,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -3044,6 +3161,9 @@
         0,
         0,
         0,
+        1,
+        0,
+        1,
         0,
         0,
         0,
@@ -3051,6 +3171,18 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0,
+        2,
         0,
         0,
         0,
@@ -3064,8 +3196,8 @@
       "produces_count": 0,
       "consumes_count": 1,
       "activity": {
-        "commits_30d": 0,
-        "commits_90d": 28,
+        "commits_30d": 19,
+        "commits_90d": 40,
         "complete": true
       },
       "team_activity": {
@@ -3078,8 +3210,8 @@
         "unknown_reason": "No explicit team author emails configured"
       },
       "attention": {
-        "activity": "low",
-        "priority": "medium",
+        "activity": "medium",
+        "priority": "high",
         "reasons": [
           "AI files exceed the configured lag threshold"
         ]
@@ -3104,8 +3236,29 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 2,
+      "commits_90d": 1,
       "commits_90d_trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
@@ -3122,27 +3275,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         0,
         0,
@@ -3204,7 +3336,7 @@
       "consumes_count": 17,
       "activity": {
         "commits_30d": 0,
-        "commits_90d": 2,
+        "commits_90d": 1,
         "complete": true
       },
       "team_activity": {
@@ -3242,24 +3374,9 @@
           "loc": 107
         }
       ],
-      "commits_30d": 4,
+      "commits_30d": 0,
       "commits_90d": 4,
       "commits_90d_trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -3334,6 +3451,21 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0
       ],
       "contributor_count": 2,
@@ -3342,7 +3474,7 @@
       "produces_count": 0,
       "consumes_count": 0,
       "activity": {
-        "commits_30d": 4,
+        "commits_30d": 0,
         "commits_90d": 4,
         "complete": true
       },
@@ -3396,9 +3528,20 @@
       "kind": "repository reference",
       "confidence": "low",
       "evidence": {
+        "path": ".github/workflows/guard-agent-config.yml",
+        "line": 8,
+        "head_sha": "b7599670a6e88808bff5071c7c440ad1c27bd3a4"
+      }
+    },
+    {
+      "source": "rajbos/Jarvis",
+      "target": "rajbos/ai-engineering-fluency",
+      "kind": "repository reference",
+      "confidence": "low",
+      "evidence": {
         "path": "package.json",
         "line": 59,
-        "head_sha": "c18cf87e6d79bd988e6448e3b197d980628604b2"
+        "head_sha": "b7599670a6e88808bff5071c7c440ad1c27bd3a4"
       }
     },
     {
@@ -3409,7 +3552,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 63,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3420,7 +3563,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 75,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3431,7 +3574,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 23,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3442,7 +3585,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 27,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3453,7 +3596,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-billing-business-value.md",
         "line": 64,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3464,7 +3607,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 8,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3475,7 +3618,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 88,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3486,7 +3629,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 91,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3497,7 +3640,7 @@
       "evidence": {
         "path": "_posts/2021-12-27-GitHub-App-from-manifest.md",
         "line": 35,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3508,7 +3651,7 @@
       "evidence": {
         "path": "_posts/2025-12-20-Copilot-Agent-example.md",
         "line": 94,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3519,7 +3662,7 @@
       "evidence": {
         "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
         "line": 41,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     },
     {
@@ -3530,7 +3673,7 @@
       "evidence": {
         "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
         "line": 69,
-        "head_sha": "a1849e81d9813cd19185bbd17240332d3d9dd894"
+        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
       }
     }
   ],
