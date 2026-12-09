@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:03:04.000Z",
+  "generated_at": "2026-12-09T20:20:35.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,9 +941,9 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "738849ed3e17ffd97d8d3b1592965b23eb267139",
+      "head_sha": "95779a162edcaf9b08d0d4f18dd950c18cc48bed",
       "files": 1641,
-      "bytes": 30059709,
+      "bytes": 30060159,
       "source_loc": 318705,
       "languages": [
         {
@@ -972,10 +972,9 @@
           "loc": 3869
         }
       ],
-      "commits_30d": 405,
-      "commits_90d": 977,
+      "commits_30d": 406,
+      "commits_90d": 975,
       "commits_90d_trend": [
-        10,
         21,
         67,
         23,
@@ -1064,7 +1063,8 @@
         0,
         0,
         0,
-        0
+        0,
+        8
       ],
       "contributor_count": 29,
       "adr_count": 15,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 301,
       "activity": {
-        "commits_30d": 408,
-        "commits_90d": 977,
+        "commits_30d": 409,
+        "commits_90d": 984,
         "complete": true
       },
       "team_activity": {
@@ -1252,7 +1252,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -1269,6 +1268,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1677,7 +1677,6 @@
       "commits_90d": 4,
       "commits_90d_trend": [
         0,
-        0,
         2,
         0,
         0,
@@ -1735,6 +1734,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -1840,7 +1840,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1892,6 +1891,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -1994,7 +1994,6 @@
         0,
         0,
         0,
-        0,
         9,
         0,
         0,
@@ -2063,6 +2062,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2113,7 +2113,6 @@
       "commits_30d": 17,
       "commits_90d": 29,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2202,6 +2201,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2265,7 +2265,6 @@
         0,
         0,
         0,
-        0,
         4,
         0,
         0,
@@ -2302,6 +2301,7 @@
         0,
         10,
         3,
+        0,
         0,
         0,
         0,
@@ -2396,10 +2396,9 @@
           "loc": 187
         }
       ],
-      "commits_30d": 47,
-      "commits_90d": 322,
+      "commits_30d": 46,
+      "commits_90d": 310,
       "commits_90d_trend": [
-        12,
         8,
         0,
         0,
@@ -2488,6 +2487,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -2555,8 +2555,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2674,10 +2674,9 @@
           "loc": 313
         }
       ],
-      "commits_30d": 5,
+      "commits_30d": 0,
       "commits_90d": 6,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2766,6 +2765,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 4,
@@ -2774,7 +2774,7 @@
       "produces_count": 0,
       "consumes_count": 11,
       "activity": {
-        "commits_30d": 6,
+        "commits_30d": 5,
         "commits_90d": 6,
         "complete": true
       },
@@ -2831,8 +2831,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2965,8 +2965,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -3065,9 +3065,9 @@
     },
     {
       "full_name": "rajbos/rajbos.github.io",
-      "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea",
+      "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5",
       "files": 753,
-      "bytes": 183363870,
+      "bytes": 183364752,
       "source_loc": 1667,
       "languages": [
         {
@@ -3096,10 +3096,9 @@
           "loc": 1
         }
       ],
-      "commits_30d": 19,
-      "commits_90d": 40,
+      "commits_30d": 23,
+      "commits_90d": 44,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -3188,7 +3187,8 @@
         0,
         0,
         0,
-        0
+        0,
+        4
       ],
       "contributor_count": 11,
       "adr_count": 0,
@@ -3196,8 +3196,8 @@
       "produces_count": 0,
       "consumes_count": 1,
       "activity": {
-        "commits_30d": 19,
-        "commits_90d": 40,
+        "commits_30d": 23,
+        "commits_90d": 44,
         "complete": true
       },
       "team_activity": {
@@ -3258,8 +3258,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3423,8 +3423,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3552,7 +3552,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 63,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3563,7 +3563,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 75,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3574,7 +3574,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 23,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3585,7 +3585,7 @@
       "evidence": {
         "path": "_posts/2026-05-06-OSS-projects.md",
         "line": 27,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3596,7 +3596,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-billing-business-value.md",
         "line": 64,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3607,7 +3607,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 8,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3618,7 +3618,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 88,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3629,7 +3629,7 @@
       "evidence": {
         "path": "_posts/2026-05-15-ai-engineering-fluency-extension.md",
         "line": 91,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3640,7 +3640,7 @@
       "evidence": {
         "path": "_posts/2021-12-27-GitHub-App-from-manifest.md",
         "line": 35,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3651,7 +3651,7 @@
       "evidence": {
         "path": "_posts/2025-12-20-Copilot-Agent-example.md",
         "line": 94,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3662,7 +3662,7 @@
       "evidence": {
         "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
         "line": 41,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     },
     {
@@ -3673,7 +3673,7 @@
       "evidence": {
         "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
         "line": 69,
-        "head_sha": "6b47137edf5144b24226d942d0ec0f3483dd0fea"
+        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     }
   ],
