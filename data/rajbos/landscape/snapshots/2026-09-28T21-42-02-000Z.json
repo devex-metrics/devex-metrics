@@ -1592,18 +1592,6 @@
       }
     },
     {
-      "full_name": "rajbos/check-dependabot",
-      "head_sha": "349d265d40521d161ad54237b4e022b382335586",
-      "ai_files": [],
-      "ai_summary": {
-        "count": 0,
-        "stale_count": 0,
-        "max_lag_days": null,
-        "unknown_count": 0,
-        "status": "known"
-      }
-    },
-    {
       "full_name": "rajbos/CleanupCopilotLicenses",
       "head_sha": "098d72c6b3193d31482688f66b44cc4d1993a268",
       "ai_files": [],
