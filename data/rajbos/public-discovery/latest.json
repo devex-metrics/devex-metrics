@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:10:38.000Z",
+  "generated_at": "2026-12-12T21:51:53.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,25 +941,25 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "a1220b1dd1f0bcc2782f70c9b8ea0b101f03ced8",
-      "files": 1716,
-      "bytes": 30874251,
-      "source_loc": 332363,
+      "head_sha": "b760cdcb79c7ace8471c64247ee199bd66d06b4b",
+      "files": 1742,
+      "bytes": 31167998,
+      "source_loc": 337054,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 910,
-          "loc": 275467
+          "files": 934,
+          "loc": 279536
         },
         {
           "name": "JavaScript",
-          "files": 112,
-          "loc": 30320
+          "files": 114,
+          "loc": 30700
         },
         {
           "name": "CSS",
-          "files": 22,
-          "loc": 12088
+          "files": 23,
+          "loc": 12330
         },
         {
           "name": "Python",
@@ -972,10 +972,9 @@
           "loc": 3880
         }
       ],
-      "commits_30d": 535,
-      "commits_90d": 1018,
+      "commits_30d": 557,
+      "commits_90d": 1023,
       "commits_90d_trend": [
-        23,
         10,
         12,
         14,
@@ -1064,7 +1063,8 @@
         0,
         55,
         21,
-        62
+        65,
+        25
       ],
       "contributor_count": 29,
       "adr_count": 16,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 310,
       "activity": {
-        "commits_30d": 535,
-        "commits_90d": 1018,
+        "commits_30d": 561,
+        "commits_90d": 1024,
         "complete": true
       },
       "team_activity": {
@@ -1249,7 +1249,6 @@
       "commits_30d": 0,
       "commits_90d": 7,
       "commits_90d_trend": [
-        0,
         1,
         0,
         0,
@@ -1266,6 +1265,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1596,8 +1596,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1703,7 +1703,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1755,6 +1754,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -1902,8 +1902,8 @@
         0,
         0,
         0,
-        0,
-        4
+        4,
+        0
       ],
       "contributor_count": 2,
       "adr_count": 0,
@@ -1966,7 +1966,6 @@
       "commits_30d": 1,
       "commits_90d": 16,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2055,6 +2054,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2086,9 +2086,9 @@
     },
     {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
-      "head_sha": "4d2f4a20a9d4bc2fb71f08e0054143a72bb19da9",
+      "head_sha": "5d61824865ff7992d4b0b60578b5e50dabccbb9e",
       "files": 72,
-      "bytes": 491933,
+      "bytes": 492435,
       "source_loc": 5476,
       "languages": [
         {
@@ -2102,10 +2102,9 @@
           "loc": 824
         }
       ],
-      "commits_30d": 19,
-      "commits_90d": 31,
+      "commits_30d": 25,
+      "commits_90d": 37,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2194,6 +2193,7 @@
         0,
         0,
         0,
+        6,
         2
       ],
       "contributor_count": 9,
@@ -2202,8 +2202,8 @@
       "produces_count": 5,
       "consumes_count": 32,
       "activity": {
-        "commits_30d": 19,
-        "commits_90d": 31,
+        "commits_30d": 25,
+        "commits_90d": 37,
         "complete": true
       },
       "team_activity": {
@@ -2237,7 +2237,6 @@
       "commits_30d": 0,
       "commits_90d": 17,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2291,6 +2290,7 @@
         0,
         10,
         3,
+        0,
         0,
         0,
         0,
@@ -2388,10 +2388,9 @@
           "loc": 188
         }
       ],
-      "commits_30d": 85,
+      "commits_30d": 77,
       "commits_90d": 341,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2480,7 +2479,8 @@
         0,
         6,
         4,
-        29
+        29,
+        0
       ],
       "contributor_count": 7,
       "adr_count": 2,
@@ -2488,7 +2488,7 @@
       "produces_count": 12,
       "consumes_count": 64,
       "activity": {
-        "commits_30d": 85,
+        "commits_30d": 77,
         "commits_90d": 341,
         "complete": true
       },
@@ -2544,8 +2544,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2724,9 +2724,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2820,8 +2820,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2923,9 +2923,9 @@
     },
     {
       "full_name": "rajbos/rajbos",
-      "head_sha": "cfbfb9611e8885667d16f35a3bffee289edd2c02",
+      "head_sha": "d033dcba26f030991f4b066b618531ce34dee869",
       "files": 48,
-      "bytes": 576988,
+      "bytes": 577754,
       "source_loc": 4488,
       "languages": [
         {
@@ -2934,10 +2934,9 @@
           "loc": 4488
         }
       ],
-      "commits_30d": 0,
-      "commits_90d": 2,
+      "commits_30d": 2,
+      "commits_90d": 4,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -3026,7 +3025,8 @@
         0,
         0,
         0,
-        0
+        0,
+        2
       ],
       "contributor_count": 7,
       "adr_count": 0,
@@ -3034,8 +3034,8 @@
       "produces_count": 3,
       "consumes_count": 26,
       "activity": {
-        "commits_30d": 0,
-        "commits_90d": 2,
+        "commits_30d": 2,
+        "commits_90d": 4,
         "complete": true
       },
       "team_activity": {
@@ -3049,10 +3049,8 @@
       },
       "attention": {
         "activity": "low",
-        "priority": "medium",
-        "reasons": [
-          "AI files exceed the configured lag threshold"
-        ]
+        "priority": "low",
+        "reasons": []
       }
     },
     {
@@ -3091,7 +3089,6 @@
       "commits_30d": 22,
       "commits_90d": 44,
       "commits_90d_trend": [
-        0,
         1,
         0,
         0,
@@ -3180,6 +3177,7 @@
         0,
         4,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3247,8 +3245,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3412,8 +3410,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3776,6 +3774,28 @@
         "path": "robs-projects-and-practices.md",
         "line": 181,
         "head_sha": "d42df46c8cd69aa8e371fbb4cf3262a670beb428"
+      }
+    },
+    {
+      "source": "rajbos/rajbos",
+      "target": "rajbos/ai-engineering-fluency",
+      "kind": "repository reference",
+      "confidence": "low",
+      "evidence": {
+        "path": "README.md",
+        "line": 23,
+        "head_sha": "d033dcba26f030991f4b066b618531ce34dee869"
+      }
+    },
+    {
+      "source": "rajbos/rajbos",
+      "target": "rajbos/dotfiles",
+      "kind": "repository reference",
+      "confidence": "low",
+      "evidence": {
+        "path": "README.md",
+        "line": 25,
+        "head_sha": "d033dcba26f030991f4b066b618531ce34dee869"
       }
     },
     {
