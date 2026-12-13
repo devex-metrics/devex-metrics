@@ -3997,22 +3997,6 @@
       "team_commits_90d": null
     },
     {
-      "full_name": "rajbos/github-models-example",
-      "head_sha": "6a9f53a3ec65d90c5ade32d1643e2e219b3b2bf6",
-      "ai_files": [],
-      "ai_summary": {
-        "count": 0,
-        "stale_count": 0,
-        "max_lag_days": null,
-        "unknown_count": 0,
-        "status": "known"
-      },
-      "commits_30d": 0,
-      "commits_90d": 0,
-      "team_commits_30d": null,
-      "team_commits_90d": null
-    },
-    {
       "full_name": "rajbos/github-org-information",
       "head_sha": "c0bc229fd752e8d8a341bacf1242b72197932c04",
       "ai_files": [],
