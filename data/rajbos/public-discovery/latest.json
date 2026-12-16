@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:13:37.000Z",
+  "generated_at": "2026-12-16T17:12:39.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,9 +941,9 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "abb53025475db672361840ed792877c70fc8f210",
+      "head_sha": "c085663b6f96679a315b194613ab81cd87302cf3",
       "files": 1951,
-      "bytes": 32778541,
+      "bytes": 32778819,
       "source_loc": 364574,
       "languages": [
         {
@@ -972,8 +972,8 @@
           "loc": 4068
         }
       ],
-      "commits_30d": 639,
-      "commits_90d": 1081,
+      "commits_30d": 640,
+      "commits_90d": 1082,
       "commits_90d_trend": [
         6,
         8,
@@ -1064,7 +1064,7 @@
         21,
         47,
         20,
-        0
+        1
       ],
       "contributor_count": 29,
       "adr_count": 16,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 334,
       "activity": {
-        "commits_30d": 647,
-        "commits_90d": 1095,
+        "commits_30d": 648,
+        "commits_90d": 1087,
         "complete": true
       },
       "team_activity": {
