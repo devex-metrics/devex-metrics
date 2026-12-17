@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:12:39.000Z",
+  "generated_at": "2026-12-17T12:45:08.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -972,10 +972,9 @@
           "loc": 4068
         }
       ],
-      "commits_30d": 640,
-      "commits_90d": 1082,
+      "commits_30d": 626,
+      "commits_90d": 1076,
       "commits_90d_trend": [
-        6,
         8,
         3,
         10,
@@ -1064,7 +1063,8 @@
         21,
         47,
         20,
-        1
+        1,
+        0
       ],
       "contributor_count": 29,
       "adr_count": 16,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 334,
       "activity": {
-        "commits_30d": 648,
-        "commits_90d": 1087,
+        "commits_30d": 630,
+        "commits_90d": 1081,
         "complete": true
       },
       "team_activity": {
@@ -1251,7 +1251,6 @@
       "commits_90d_trend": [
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -1261,6 +1260,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1591,8 +1591,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1698,7 +1698,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1750,6 +1749,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -1897,8 +1897,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -1966,7 +1966,6 @@
       "commits_30d": 1,
       "commits_90d": 16,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2055,6 +2054,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2105,7 +2105,6 @@
       "commits_30d": 29,
       "commits_90d": 41,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2194,6 +2193,7 @@
         0,
         2,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2237,7 +2237,6 @@
       "commits_30d": 0,
       "commits_90d": 17,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2326,6 +2325,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 5,
@@ -2357,9 +2357,9 @@
     },
     {
       "full_name": "rajbos/Jarvis",
-      "head_sha": "a359772b4f33ca48278794094e1ea0955c2e2fbf",
+      "head_sha": "4ce5b86fe0fc846a157dae7fe8661a610e2eed33",
       "files": 591,
-      "bytes": 6581318,
+      "bytes": 6578632,
       "source_loc": 98953,
       "languages": [
         {
@@ -2388,10 +2388,9 @@
           "loc": 188
         }
       ],
-      "commits_30d": 77,
+      "commits_30d": 79,
       "commits_90d": 342,
       "commits_90d_trend": [
-        3,
         6,
         0,
         6,
@@ -2480,6 +2479,7 @@
         0,
         1,
         0,
+        3,
         0
       ],
       "contributor_count": 7,
@@ -2488,8 +2488,8 @@
       "produces_count": 12,
       "consumes_count": 64,
       "activity": {
-        "commits_30d": 77,
-        "commits_90d": 342,
+        "commits_30d": 79,
+        "commits_90d": 345,
         "complete": true
       },
       "team_activity": {
@@ -2539,8 +2539,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2719,9 +2719,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2815,8 +2815,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2949,7 +2949,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -3023,6 +3022,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -3087,9 +3087,8 @@
         }
       ],
       "commits_30d": 21,
-      "commits_90d": 43,
+      "commits_90d": 38,
       "commits_90d_trend": [
-        5,
         0,
         0,
         0,
@@ -3178,6 +3177,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3187,7 +3187,7 @@
       "consumes_count": 1,
       "activity": {
         "commits_30d": 21,
-        "commits_90d": 43,
+        "commits_90d": 39,
         "complete": true
       },
       "team_activity": {
@@ -3240,8 +3240,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3405,8 +3405,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3520,7 +3520,7 @@
       "evidence": {
         "path": ".github/workflows/guard-agent-config.yml",
         "line": 8,
-        "head_sha": "a359772b4f33ca48278794094e1ea0955c2e2fbf"
+        "head_sha": "4ce5b86fe0fc846a157dae7fe8661a610e2eed33"
       }
     },
     {
@@ -3531,7 +3531,7 @@
       "evidence": {
         "path": "package.json",
         "line": 61,
-        "head_sha": "a359772b4f33ca48278794094e1ea0955c2e2fbf"
+        "head_sha": "4ce5b86fe0fc846a157dae7fe8661a610e2eed33"
       }
     },
     {
