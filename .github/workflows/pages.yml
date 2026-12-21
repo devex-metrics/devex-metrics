@@ -102,7 +102,7 @@ jobs:
       # site to publish. Skip rather than deploying an empty page over a good one.
       - name: Upload Pages artifact
         if: steps.build.outputs.site-built == 'true'
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: _site
 
