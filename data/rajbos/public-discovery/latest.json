@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:34:56.000Z",
+  "generated_at": "2026-12-22T13:52:17.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,41 +941,40 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "4fb29c7388a77f7d2d66434e28f7271fca5612f4",
-      "files": 2039,
-      "bytes": 34004882,
-      "source_loc": 385465,
+      "head_sha": "acece4781d295b844d4cf4ec87a7636f4b3eaba6",
+      "files": 2087,
+      "bytes": 34576743,
+      "source_loc": 394766,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 1138,
-          "loc": 317879
+          "files": 1173,
+          "loc": 326187
         },
         {
           "name": "JavaScript",
-          "files": 133,
-          "loc": 35526
+          "files": 134,
+          "loc": 35686
         },
         {
           "name": "CSS",
           "files": 23,
-          "loc": 12405
+          "loc": 12476
         },
         {
           "name": "C#",
           "files": 33,
-          "loc": 6332
+          "loc": 6442
         },
         {
           "name": "Python",
-          "files": 24,
-          "loc": 5602
+          "files": 26,
+          "loc": 6074
         }
       ],
-      "commits_30d": 671,
-      "commits_90d": 1099,
+      "commits_30d": 690,
+      "commits_90d": 1116,
       "commits_90d_trend": [
-        12,
         8,
         5,
         0,
@@ -1064,16 +1063,17 @@
         19,
         24,
         2,
-        6
+        24,
+        11
       ],
       "contributor_count": 29,
       "adr_count": 16,
       "manifest_count": 15,
       "produces_count": 34,
-      "consumes_count": 334,
+      "consumes_count": 341,
       "activity": {
-        "commits_30d": 671,
-        "commits_90d": 1101,
+        "commits_30d": 700,
+        "commits_90d": 1125,
         "complete": true
       },
       "team_activity": {
@@ -1250,12 +1250,12 @@
       "commits_90d": 5,
       "commits_90d_trend": [
         0,
-        0,
         4,
         0,
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1586,8 +1586,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1693,7 +1693,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1745,6 +1744,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -1892,8 +1892,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -1966,7 +1966,6 @@
       "commits_30d": 1,
       "commits_90d": 16,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2055,6 +2054,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2105,7 +2105,6 @@
       "commits_30d": 23,
       "commits_90d": 41,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2194,6 +2193,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2244,7 +2244,6 @@
         0,
         0,
         0,
-        0,
         4,
         0,
         0,
@@ -2281,6 +2280,7 @@
         0,
         10,
         3,
+        0,
         0,
         0,
         0,
@@ -2388,10 +2388,9 @@
           "loc": 188
         }
       ],
-      "commits_30d": 117,
-      "commits_90d": 379,
+      "commits_30d": 110,
+      "commits_90d": 344,
       "commits_90d_trend": [
-        35,
         9,
         4,
         0,
@@ -2480,7 +2479,8 @@
         4,
         27,
         6,
-        8
+        8,
+        0
       ],
       "contributor_count": 7,
       "adr_count": 2,
@@ -2489,7 +2489,7 @@
       "consumes_count": 66,
       "activity": {
         "commits_30d": 117,
-        "commits_90d": 379,
+        "commits_90d": 354,
         "complete": true
       },
       "team_activity": {
@@ -2533,9 +2533,9 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 1,
+      "commits_90d": 0,
       "commits_90d_trend": [
-        1,
+        0,
         0,
         0,
         0,
@@ -2714,9 +2714,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2810,8 +2810,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2944,7 +2944,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -3026,6 +3025,7 @@
         0,
         7,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -3087,9 +3087,8 @@
         }
       ],
       "commits_30d": 21,
-      "commits_90d": 38,
+      "commits_90d": 36,
       "commits_90d_trend": [
-        2,
         0,
         0,
         0,
@@ -3178,6 +3177,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3235,8 +3235,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3400,8 +3400,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
