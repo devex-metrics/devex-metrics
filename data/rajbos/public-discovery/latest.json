@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:52:17.000Z",
+  "generated_at": "2026-12-23T13:28:21.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,15 +941,15 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "acece4781d295b844d4cf4ec87a7636f4b3eaba6",
-      "files": 2087,
-      "bytes": 34576743,
-      "source_loc": 394766,
+      "head_sha": "2da802852ba2e53525b6ddbd29f47ab5eb59ec3a",
+      "files": 2089,
+      "bytes": 34597433,
+      "source_loc": 395128,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 1173,
-          "loc": 326187
+          "files": 1175,
+          "loc": 326549
         },
         {
           "name": "JavaScript",
@@ -972,10 +972,9 @@
           "loc": 6074
         }
       ],
-      "commits_30d": 690,
-      "commits_90d": 1116,
+      "commits_30d": 655,
+      "commits_90d": 1110,
       "commits_90d_trend": [
-        8,
         5,
         0,
         2,
@@ -1064,7 +1063,8 @@
         24,
         2,
         24,
-        11
+        13,
+        0
       ],
       "contributor_count": 29,
       "adr_count": 16,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 341,
       "activity": {
-        "commits_30d": 700,
-        "commits_90d": 1125,
+        "commits_30d": 686,
+        "commits_90d": 1115,
         "complete": true
       },
       "team_activity": {
@@ -1249,12 +1249,12 @@
       "commits_30d": 0,
       "commits_90d": 5,
       "commits_90d_trend": [
-        0,
         4,
         0,
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -1522,6 +1522,140 @@
       }
     },
     {
+      "full_name": "rajbos/Azure-scripts",
+      "head_sha": "89ac4520a17225d65ddd562d09c6d220d9da4a8f",
+      "files": 2,
+      "bytes": 3595,
+      "source_loc": 71,
+      "languages": [
+        {
+          "name": "PowerShell",
+          "files": 1,
+          "loc": 71
+        }
+      ],
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commits_90d_trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributor_count": 2,
+      "adr_count": 0,
+      "manifest_count": 0,
+      "produces_count": 0,
+      "consumes_count": 0,
+      "activity": {
+        "commits_30d": 0,
+        "commits_90d": 0,
+        "complete": true
+      },
+      "team_activity": {
+        "commits_30d": null,
+        "commits_90d": null,
+        "complete": false,
+        "available": false,
+        "matching": "unavailable",
+        "commit_count": null,
+        "unknown_reason": "No explicit team author emails configured"
+      },
+      "attention": {
+        "activity": "low",
+        "priority": "medium",
+        "reasons": [
+          "No AI files discovered"
+        ]
+      }
+    },
+    {
       "full_name": "rajbos/create-github-app-from-manifest",
       "head_sha": "395235e6553ec4025bb9cc66f46f920731b781fb",
       "files": 13,
@@ -1585,8 +1719,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1692,7 +1826,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1744,6 +1877,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -1891,8 +2025,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -1966,7 +2100,6 @@
       "commits_30d": 1,
       "commits_90d": 16,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2055,6 +2188,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2105,7 +2239,6 @@
       "commits_30d": 23,
       "commits_90d": 41,
       "commits_90d_trend": [
-        0,
         0,
         0,
         3,
@@ -2194,6 +2327,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2243,7 +2377,6 @@
         0,
         0,
         0,
-        0,
         4,
         0,
         0,
@@ -2280,6 +2413,7 @@
         0,
         10,
         3,
+        0,
         0,
         0,
         0,
@@ -2388,10 +2522,9 @@
           "loc": 188
         }
       ],
-      "commits_30d": 110,
-      "commits_90d": 344,
+      "commits_30d": 101,
+      "commits_90d": 335,
       "commits_90d_trend": [
-        9,
         4,
         0,
         6,
@@ -2480,6 +2613,7 @@
         27,
         6,
         8,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -2488,8 +2622,8 @@
       "produces_count": 12,
       "consumes_count": 66,
       "activity": {
-        "commits_30d": 117,
-        "commits_90d": 354,
+        "commits_30d": 110,
+        "commits_90d": 335,
         "complete": true
       },
       "team_activity": {
@@ -2506,150 +2640,6 @@
         "priority": "high",
         "reasons": [
           "AI files exceed the configured lag threshold"
-        ]
-      }
-    },
-    {
-      "full_name": "rajbos/mcp-registry-demo",
-      "head_sha": "5b66f6ce1e29e4d666266a2afbdd4a369d8041a0",
-      "files": 23,
-      "bytes": 328081,
-      "source_loc": 1694,
-      "languages": [
-        {
-          "name": "JavaScript",
-          "files": 8,
-          "loc": 931
-        },
-        {
-          "name": "Shell",
-          "files": 1,
-          "loc": 687
-        },
-        {
-          "name": "HTML",
-          "files": 1,
-          "loc": 76
-        }
-      ],
-      "commits_30d": 0,
-      "commits_90d": 0,
-      "commits_90d_trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "contributor_count": 3,
-      "adr_count": 0,
-      "manifest_count": 1,
-      "produces_count": 1,
-      "consumes_count": 14,
-      "activity": {
-        "commits_30d": 0,
-        "commits_90d": 1,
-        "complete": true
-      },
-      "team_activity": {
-        "commits_30d": null,
-        "commits_90d": null,
-        "complete": false,
-        "available": false,
-        "matching": "unavailable",
-        "commit_count": null,
-        "unknown_reason": "No explicit team author emails configured"
-      },
-      "attention": {
-        "activity": "low",
-        "priority": "medium",
-        "reasons": [
-          "No AI files discovered"
         ]
       }
     },
@@ -2713,9 +2703,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2809,8 +2799,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2943,7 +2933,6 @@
         0,
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -3026,6 +3015,7 @@
         7,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -3089,7 +3079,6 @@
       "commits_30d": 21,
       "commits_90d": 36,
       "commits_90d_trend": [
-        0,
         0,
         0,
         2,
@@ -3178,6 +3167,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3187,7 +3177,7 @@
       "consumes_count": 1,
       "activity": {
         "commits_30d": 21,
-        "commits_90d": 38,
+        "commits_90d": 36,
         "complete": true
       },
       "team_activity": {
@@ -3234,8 +3224,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3399,8 +3389,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3894,39 +3884,6 @@
       "evidence": {
         "path": "_posts/2021-12-27-GitHub-App-from-manifest.md",
         "line": 35,
-        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
-      }
-    },
-    {
-      "source": "rajbos/rajbos.github.io",
-      "target": "rajbos/mcp-registry-demo",
-      "kind": "repository reference",
-      "confidence": "low",
-      "evidence": {
-        "path": "_posts/2025-12-20-Copilot-Agent-example.md",
-        "line": 94,
-        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
-      }
-    },
-    {
-      "source": "rajbos/rajbos.github.io",
-      "target": "rajbos/mcp-registry-demo",
-      "kind": "repository reference",
-      "confidence": "low",
-      "evidence": {
-        "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
-        "line": 41,
-        "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
-      }
-    },
-    {
-      "source": "rajbos/rajbos.github.io",
-      "target": "rajbos/mcp-registry-demo",
-      "kind": "repository reference",
-      "confidence": "low",
-      "evidence": {
-        "path": "_posts/2026-03-13-running-mcp-servers-securely.md",
-        "line": 69,
         "head_sha": "39c44f786dde07e274e81259b43d8b677b180ca5"
       }
     }
