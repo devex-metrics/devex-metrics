@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:45:05.000Z",
+  "generated_at": "2026-12-27T13:03:53.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,25 +941,25 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "51d6b0d617abf79743fec061fdab1a7525e66093",
-      "files": 2103,
-      "bytes": 34607489,
-      "source_loc": 395677,
+      "head_sha": "6b39767e0819e6168068836f4b8ab5fa8d19cc16",
+      "files": 2170,
+      "bytes": 35483274,
+      "source_loc": 404168,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 1189,
-          "loc": 327085
+          "files": 1211,
+          "loc": 332135
         },
         {
           "name": "JavaScript",
-          "files": 134,
-          "loc": 35696
+          "files": 140,
+          "loc": 38797
         },
         {
           "name": "CSS",
-          "files": 23,
-          "loc": 12476
+          "files": 25,
+          "loc": 12816
         },
         {
           "name": "C#",
@@ -972,10 +972,9 @@
           "loc": 6074
         }
       ],
-      "commits_30d": 560,
-      "commits_90d": 1115,
+      "commits_30d": 576,
+      "commits_90d": 1112,
       "commits_90d_trend": [
-        21,
         11,
         17,
         13,
@@ -1064,16 +1063,17 @@
         0,
         3,
         0,
-        9
+        24,
+        3
       ],
       "contributor_count": 29,
       "adr_count": 16,
       "manifest_count": 15,
       "produces_count": 34,
-      "consumes_count": 341,
+      "consumes_count": 344,
       "activity": {
-        "commits_30d": 582,
-        "commits_90d": 1115,
+        "commits_30d": 578,
+        "commits_90d": 1121,
         "complete": true
       },
       "team_activity": {
@@ -1249,8 +1249,8 @@
       "commits_30d": 0,
       "commits_90d": 1,
       "commits_90d_trend": [
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -1715,8 +1715,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1822,7 +1822,6 @@
       "commits_90d_trend": [
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -1874,6 +1873,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -2021,8 +2021,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -2100,7 +2100,6 @@
       "commits_30d": 1,
       "commits_90d": 16,
       "commits_90d_trend": [
-        0,
         0,
         0,
         9,
@@ -2189,6 +2188,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2237,9 +2237,8 @@
         }
       ],
       "commits_30d": 14,
-      "commits_90d": 38,
+      "commits_90d": 36,
       "commits_90d_trend": [
-        2,
         0,
         0,
         3,
@@ -2328,6 +2327,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 9,
@@ -2337,7 +2337,7 @@
       "consumes_count": 32,
       "activity": {
         "commits_30d": 14,
-        "commits_90d": 41,
+        "commits_90d": 36,
         "complete": true
       },
       "team_activity": {
@@ -2371,7 +2371,6 @@
       "commits_30d": 0,
       "commits_90d": 17,
       "commits_90d_trend": [
-        0,
         0,
         0,
         4,
@@ -2460,6 +2459,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 5,
@@ -2491,15 +2491,15 @@
     },
     {
       "full_name": "rajbos/Jarvis",
-      "head_sha": "8c0b62b41af4c8544b31bd6a060f7a616934afde",
+      "head_sha": "bad8841c94f8dab6eb34a85734b38f93f06d59d5",
       "files": 589,
-      "bytes": 6658402,
-      "source_loc": 100595,
+      "bytes": 6660379,
+      "source_loc": 100632,
       "languages": [
         {
           "name": "TypeScript",
           "files": 380,
-          "loc": 91203
+          "loc": 91240
         },
         {
           "name": "CSS",
@@ -2522,10 +2522,9 @@
           "loc": 188
         }
       ],
-      "commits_30d": 99,
-      "commits_90d": 325,
+      "commits_30d": 109,
+      "commits_90d": 314,
       "commits_90d_trend": [
-        21,
         12,
         19,
         4,
@@ -2611,9 +2610,10 @@
         6,
         8,
         0,
+        3,
         0,
         0,
-        0,
+        7,
         0
       ],
       "contributor_count": 7,
@@ -2622,8 +2622,8 @@
       "produces_count": 12,
       "consumes_count": 66,
       "activity": {
-        "commits_30d": 99,
-        "commits_90d": 331,
+        "commits_30d": 109,
+        "commits_90d": 333,
         "complete": true
       },
       "team_activity": {
@@ -2699,9 +2699,9 @@
         0,
         0,
         0,
-        0,
         1,
         5,
+        0,
         0,
         0,
         0,
@@ -2795,8 +2795,8 @@
       "commits_90d_trend": [
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2929,7 +2929,6 @@
       "commits_90d_trend": [
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -3016,6 +3015,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -3079,7 +3079,6 @@
       "commits_30d": 21,
       "commits_90d": 34,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -3168,6 +3167,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3177,7 +3177,7 @@
       "consumes_count": 1,
       "activity": {
         "commits_30d": 21,
-        "commits_90d": 36,
+        "commits_90d": 34,
         "complete": true
       },
       "team_activity": {
@@ -3220,8 +3220,8 @@
       "commits_90d_trend": [
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3385,8 +3385,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3510,7 +3510,7 @@
       "evidence": {
         "path": ".github/workflows/guard-agent-config.yml",
         "line": 8,
-        "head_sha": "8c0b62b41af4c8544b31bd6a060f7a616934afde"
+        "head_sha": "bad8841c94f8dab6eb34a85734b38f93f06d59d5"
       }
     },
     {
@@ -3521,7 +3521,7 @@
       "evidence": {
         "path": "package.json",
         "line": 61,
-        "head_sha": "8c0b62b41af4c8544b31bd6a060f7a616934afde"
+        "head_sha": "bad8841c94f8dab6eb34a85734b38f93f06d59d5"
       }
     },
     {
