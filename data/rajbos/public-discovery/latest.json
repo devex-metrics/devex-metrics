@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:03:53.000Z",
+  "generated_at": "2026-12-28T15:51:17.000Z",
   "scanner_version": "0.2.0",
   "repositories": [
     {
@@ -941,15 +941,15 @@
     },
     {
       "full_name": "rajbos/ai-engineering-fluency",
-      "head_sha": "6b39767e0819e6168068836f4b8ab5fa8d19cc16",
-      "files": 2170,
-      "bytes": 35483274,
-      "source_loc": 404168,
+      "head_sha": "2cb9e941d6c82c8d8439740e14065af5b5fb8612",
+      "files": 2184,
+      "bytes": 35631198,
+      "source_loc": 406042,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 1211,
-          "loc": 332135
+          "files": 1219,
+          "loc": 333920
         },
         {
           "name": "JavaScript",
@@ -972,10 +972,9 @@
           "loc": 6074
         }
       ],
-      "commits_30d": 576,
-      "commits_90d": 1112,
+      "commits_30d": 597,
+      "commits_90d": 1122,
       "commits_90d_trend": [
-        11,
         17,
         13,
         13,
@@ -1064,7 +1063,8 @@
         3,
         0,
         24,
-        3
+        12,
+        12
       ],
       "contributor_count": 29,
       "adr_count": 16,
@@ -1072,8 +1072,8 @@
       "produces_count": 34,
       "consumes_count": 344,
       "activity": {
-        "commits_30d": 578,
-        "commits_90d": 1121,
+        "commits_30d": 597,
+        "commits_90d": 1123,
         "complete": true
       },
       "team_activity": {
@@ -1247,9 +1247,9 @@
         }
       ],
       "commits_30d": 0,
-      "commits_90d": 1,
+      "commits_90d": 0,
       "commits_90d_trend": [
-        1,
+        0,
         0,
         0,
         0,
@@ -1347,7 +1347,7 @@
       "consumes_count": 3,
       "activity": {
         "commits_30d": 0,
-        "commits_90d": 1,
+        "commits_90d": 0,
         "complete": true
       },
       "team_activity": {
@@ -1714,8 +1714,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1821,7 +1821,6 @@
       "commits_90d": 5,
       "commits_90d_trend": [
         0,
-        0,
         2,
         0,
         0,
@@ -1873,6 +1872,7 @@
         0,
         0,
         3,
+        0,
         0,
         0,
         0,
@@ -2020,8 +2020,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -2100,7 +2100,6 @@
       "commits_30d": 1,
       "commits_90d": 16,
       "commits_90d_trend": [
-        0,
         0,
         9,
         0,
@@ -2189,6 +2188,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 6,
@@ -2220,15 +2220,15 @@
     },
     {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
-      "head_sha": "fa4db6c9a70a7165c030af9d80c1208871296894",
-      "files": 72,
-      "bytes": 492435,
-      "source_loc": 5476,
+      "head_sha": "52af468cf8c9b37669d6c0e3e522dbac27ffe4f4",
+      "files": 73,
+      "bytes": 396676,
+      "source_loc": 5583,
       "languages": [
         {
           "name": "C#",
-          "files": 32,
-          "loc": 4652
+          "files": 33,
+          "loc": 4759
         },
         {
           "name": "PowerShell",
@@ -2236,10 +2236,9 @@
           "loc": 824
         }
       ],
-      "commits_30d": 14,
-      "commits_90d": 36,
+      "commits_30d": 25,
+      "commits_90d": 47,
       "commits_90d_trend": [
-        0,
         0,
         3,
         0,
@@ -2302,7 +2301,7 @@
         0,
         0,
         0,
-        4,
+        5,
         0,
         0,
         0,
@@ -2328,7 +2327,8 @@
         0,
         0,
         0,
-        0
+        6,
+        4
       ],
       "contributor_count": 9,
       "adr_count": 0,
@@ -2336,8 +2336,8 @@
       "produces_count": 5,
       "consumes_count": 32,
       "activity": {
-        "commits_30d": 14,
-        "commits_90d": 36,
+        "commits_30d": 25,
+        "commits_90d": 47,
         "complete": true
       },
       "team_activity": {
@@ -2371,7 +2371,6 @@
       "commits_30d": 0,
       "commits_90d": 17,
       "commits_90d_trend": [
-        0,
         0,
         4,
         0,
@@ -2460,6 +2459,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 5,
@@ -2491,20 +2491,20 @@
     },
     {
       "full_name": "rajbos/Jarvis",
-      "head_sha": "bad8841c94f8dab6eb34a85734b38f93f06d59d5",
-      "files": 589,
-      "bytes": 6660379,
-      "source_loc": 100632,
+      "head_sha": "bde7df46794aed26ad019a9958c1ea08cc8bc71c",
+      "files": 595,
+      "bytes": 6713570,
+      "source_loc": 101694,
       "languages": [
         {
           "name": "TypeScript",
-          "files": 380,
-          "loc": 91240
+          "files": 385,
+          "loc": 92335
         },
         {
           "name": "CSS",
           "files": 3,
-          "loc": 7433
+          "loc": 7400
         },
         {
           "name": "JavaScript",
@@ -2522,10 +2522,9 @@
           "loc": 188
         }
       ],
-      "commits_30d": 109,
-      "commits_90d": 314,
+      "commits_30d": 119,
+      "commits_90d": 312,
       "commits_90d_trend": [
-        12,
         19,
         4,
         0,
@@ -2614,7 +2613,8 @@
         0,
         0,
         7,
-        0
+        0,
+        10
       ],
       "contributor_count": 7,
       "adr_count": 2,
@@ -2622,8 +2622,8 @@
       "produces_count": 12,
       "consumes_count": 66,
       "activity": {
-        "commits_30d": 109,
-        "commits_90d": 333,
+        "commits_30d": 119,
+        "commits_90d": 313,
         "complete": true
       },
       "team_activity": {
@@ -2645,21 +2645,20 @@
     },
     {
       "full_name": "rajbos/mistral-openapi-spec-checker",
-      "head_sha": "29348cec599a825bb7648e9c56e0e6fe115212f8",
+      "head_sha": "a1fd296cecea42d37d834d353d57528a95ff45a9",
       "files": 11,
-      "bytes": 25876,
-      "source_loc": 313,
+      "bytes": 30131,
+      "source_loc": 394,
       "languages": [
         {
           "name": "Python",
           "files": 2,
-          "loc": 313
+          "loc": 394
         }
       ],
-      "commits_30d": 0,
-      "commits_90d": 6,
+      "commits_30d": 5,
+      "commits_90d": 11,
       "commits_90d_trend": [
-        0,
         0,
         0,
         0,
@@ -2748,7 +2747,8 @@
         0,
         0,
         0,
-        0
+        0,
+        5
       ],
       "contributor_count": 4,
       "adr_count": 0,
@@ -2756,8 +2756,8 @@
       "produces_count": 0,
       "consumes_count": 11,
       "activity": {
-        "commits_30d": 0,
-        "commits_90d": 6,
+        "commits_30d": 5,
+        "commits_90d": 11,
         "complete": true
       },
       "team_activity": {
@@ -2794,8 +2794,8 @@
       "commits_90d": 3,
       "commits_90d_trend": [
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -2928,7 +2928,6 @@
       "commits_90d": 11,
       "commits_90d_trend": [
         0,
-        0,
         2,
         0,
         0,
@@ -3016,6 +3015,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 7,
@@ -3079,7 +3079,6 @@
       "commits_30d": 21,
       "commits_90d": 34,
       "commits_90d_trend": [
-        0,
         0,
         0,
         3,
@@ -3168,6 +3167,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "contributor_count": 11,
@@ -3219,8 +3219,8 @@
       "commits_90d": 1,
       "commits_90d_trend": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -3384,8 +3384,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0,
         0,
@@ -3510,7 +3510,7 @@
       "evidence": {
         "path": ".github/workflows/guard-agent-config.yml",
         "line": 8,
-        "head_sha": "bad8841c94f8dab6eb34a85734b38f93f06d59d5"
+        "head_sha": "bde7df46794aed26ad019a9958c1ea08cc8bc71c"
       }
     },
     {
@@ -3521,7 +3521,7 @@
       "evidence": {
         "path": "package.json",
         "line": 61,
-        "head_sha": "bad8841c94f8dab6eb34a85734b38f93f06d59d5"
+        "head_sha": "bde7df46794aed26ad019a9958c1ea08cc8bc71c"
       }
     },
     {
